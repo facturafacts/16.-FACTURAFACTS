@@ -1,0 +1,9 @@
+# Project Workflow Rule
+
+When the user mentions version iteration, file ingestion, outputs, or project structure:
+- Reference the workflow in PROJECT_WORKFLOW.md for guidance.
+- Ensure actions follow: Drop inputs in /ingest, process without touching data, output to /output.
+- Remind to use Git for versioning (branches/tags) to keep things robust/simple.
+- Avoid creating scattered scripts—centralize in /ingest.
+
+This rule keeps AI flexible while enforcing consistency.
