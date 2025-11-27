@@ -1,0 +1,9992 @@
+[
+  {
+    "EXPENSE_NAME": "CURSOR",
+    "AMOUNT": 800,
+    "FREQUENCY": "MONTHLY",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "GOOGLE",
+    "AMOUNT": 1948,
+    "FREQUENCY": "MONTHLY",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "GO DADDY",
+    "AMOUNT": 400,
+    "FREQUENCY": "MONTHLY",
+    "MONTH": "Octubre",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "GO DADDY P62",
+    "AMOUNT": 400,
+    "FREQUENCY": "MONTHLY",
+    "MONTH": "Junio",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "SPOTIFY",
+    "AMOUNT": 132,
+    "FREQUENCY": "MONTHLY",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "SEGURO",
+    "AMOUNT": 2300,
+    "FREQUENCY": "MONTHLY",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "TELCEL",
+    "AMOUNT": 500,
+    "FREQUENCY": "MONTHLY",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "MICROSOFT OFFICE",
+    "AMOUNT": 1849,
+    "FREQUENCY": "ANNUAL",
+    "MONTH": "Jun",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "PROTON",
+    "AMOUNT": 1700.9,
+    "FREQUENCY": "ANNUAL",
+    "MONTH": "Abril",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "CONTPAQ",
+    "AMOUNT": 11660.34483,
+    "FREQUENCY": "ANNUAL",
+    "MONTH": "Marzo",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "RENTA",
+    "AMOUNT": 10000,
+    "FREQUENCY": "MONTHLY",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  },
+  {
+    "EXPENSE_NAME": "",
+    "AMOUNT": "",
+    "FREQUENCY": "",
+    "MONTH": "",
+    "STATUS": "",
+    "FREQUENCY_1": "",
+    "DESC": "",
+    "NEXT_DUE": ""
+  }
+]

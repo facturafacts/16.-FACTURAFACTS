@@ -1,8 +1,63 @@
 /**
+ * ------------------------------------------------------------------
+ * FACTURA FACTS - MASTER SCRIPT
+ * ------------------------------------------------------------------
+ * 
+ * SECTIONS:
+ * 1. MENU & TRIGGERS
+ * 2. OPS ENGINE (Task Generation)
+ * 3. UTILITIES (Helper Functions)
+ */
+
+// ==========================================
+// 1. MENU & TRIGGERS
+// ==========================================
+
+/**
+ * Creates the "FacturaFacts" menu when the spreadsheet opens.
+ */
+function onOpen() {
+  const ui = SpreadsheetApp.getUi();
+  ui.createMenu('FacturaFacts')
+    .addItem('Generate Monthly To-Dos', 'generateMonthlyTodos')
+    .addItem('Create Ad-Hoc Todo', 'createAdHocTodo')
+    .addSeparator()
+    .addItem('Refresh Exchange Rates', 'refreshExchangeRates')
+    .addToUi();
+}
+
+/**
+ * Wrapper function to trigger the monthly generation process.
+ * This is the function mapped to the menu item.
+ */
+function generateMonthlyTodos() {
+  OpsEngine.runMonthlyGeneration();
+}
+
+/**
+ * Wrapper function to trigger the ad-hoc task creation process.
+ * This is the function mapped to the menu item.
+ */
+function createAdHocTodo() {
+  OpsEngine.runAdHocCreation();
+}
+
+/**
+ * Wrapper function to trigger the exchange rate refresh.
+ * This is the function mapped to the menu item.
+ */
+function refreshExchangeRates() {
+  OpsEngine.refreshRates();
+}
+
+// ==========================================
+// 2. OPS ENGINE
+// ==========================================
+
+/**
  * Operations Engine Logic
  * Handles the core logic for generating tasks and managing the WORK_TRACKER.
  */
-
 const OpsEngine = {
   
   /**
@@ -72,7 +127,6 @@ const OpsEngine = {
    * Refreshes exchange rates (placeholder for future logic).
    */
   refreshRates: function() {
-    const ss = SpreadsheetApp.getActiveSpreadsheet();
     // Force recalculation of GOOGLEFINANCE formulas or fetch external API
     SpreadsheetApp.flush(); 
     SpreadsheetApp.getUi().alert('Exchange rates refreshed.');
@@ -112,3 +166,44 @@ const OpsEngine = {
   }
 };
 
+// ==========================================
+// 3. UTILITIES
+// ==========================================
+
+/**
+ * Utility Functions
+ * Helpers for column mapping, logging, and data transformation.
+ */
+const Utils = {
+  
+  /**
+   * Reads a sheet's data and returns an array of objects keyed by header names.
+   * This enables column robustness (order doesn't matter).
+   * @param {GoogleAppsScript.Spreadsheet.Sheet} sheet 
+   * @returns {Object[]} Array of row objects
+   */
+  getSheetDataAsObj: function(sheet) {
+    const data = sheet.getDataRange().getValues();
+    if (data.length < 2) return []; // Empty or header only
+    
+    const headers = data[0];
+    const rows = data.slice(1);
+    
+    return rows.map(row => {
+      let obj = {};
+      headers.forEach((header, index) => {
+        obj[header] = row[index];
+      });
+      return obj;
+    });
+  },
+
+  /**
+   * Finds a column index (1-based) by its header name.
+   */
+  getColumnIndex: function(sheet, headerName) {
+    const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0];
+    const index = headers.indexOf(headerName);
+    return index >= 0 ? index + 1 : -1;
+  }
+};

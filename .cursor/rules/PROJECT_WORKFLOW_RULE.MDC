@@ -1,9 +1,26 @@
 # Project Workflow Rule
 
-When the user mentions version iteration, file ingestion, outputs, or project structure:
-- Reference the workflow in PROJECT_WORKFLOW.md for guidance.
-- Ensure actions follow: Drop inputs in /ingest, process without touching data, output to /output.
+### 1. The "Brain" (Data Mirror)
+- **Format:** JSON (`data_mirror/*.json`).
+- **Purpose:** This is the AI's "Working Memory".
+- **Rule:** The AI must always load the relevant JSON files into context before proposing changes to data or logic.
+
+### 2. Workflow: Schema & Data Updates
+When the User requests a change (e.g., "Add currency support" or "Align with Docs"):
+
+1.  **Read:** AI reads `ARCHITECTURE_AND_STATUS.md` (The Spec) and `data_mirror/*.json` (The State).
+2.  **Script:** AI creates a **temporary transformation script** (e.g., `transform/update_v3_currency.js`) that:
+    - Loads the JSON.
+    - Modifies the object structure (adds keys, transforms values).
+    - Saves the updated JSON.
+3.  **Execute:** AI runs the script to update the Mirror.
+4.  **Build:** AI runs `ingest/builder.js` to generate the new Excel file (`output/BD_vX.xlsx`).
+5.  **Cleanup:** The temporary script is discarded; the Mirror and Excel are now the new Truth.
+
+### 3. Tools
+- `ingest/shredder.js`: Excel -> JSON (The Input).
+- `ingest/builder.js`: JSON -> Excel (The Output).
+- *Transformations are bespoke scripts written by the AI on demand.*
+
 - Remind to use Git for versioning (branches/tags) to keep things robust/simple.
 - Avoid creating scattered scripts—centralize in /ingest.
-
-This rule keeps AI flexible while enforcing consistency.

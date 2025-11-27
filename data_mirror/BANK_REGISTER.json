@@ -1,0 +1,749 @@
+[
+  {
+    "DATE": 45985,
+    "DESCRIPTION": "FRUTERIA HNOS SALGADOEste cargo se encuentra en proceso",
+    "withdrawal": -31.77,
+    "deposit": null,
+    "saldo": -31.77,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45985,
+    "DESCRIPTION": "SERV TODOS LOS SANTOSEste cargo se encuentra en proceso",
+    "withdrawal": -500,
+    "deposit": null,
+    "saldo": -500,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45982,
+    "DESCRIPTION": "AGRICOLE COOPERATIVAEste cargo se encuentra en proceso",
+    "withdrawal": -350,
+    "deposit": null,
+    "saldo": -350,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45982,
+    "DESCRIPTION": "MBAN01002511210089907479 SPEI RECIBIDO, BCO:0012 BBVA MEXICO HR LIQ: 14:43:58 DEL CLIENTE JAVIER DE JESUS GUTIERREZ GUAJARDO DE LA CLABE 012180004131122172 CON RFC GUGJ600627MU8 CONCEPTO: donacion REFERENCIA: 0811250 CVE RAST: MBAN01002511210089907479",
+    "withdrawal": null,
+    "deposit": 15834,
+    "saldo": 19862.91,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45980,
+    "DESCRIPTION": "PAGO REFERENCIADO 522736932325 Impuesto Deposito Referenciado",
+    "withdrawal": -23,
+    "deposit": null,
+    "saldo": 4028.91,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45980,
+    "DESCRIPTION": "PAGO REFERENCIADO 522725932325 Impuesto Deposito Referenciado",
+    "withdrawal": -197,
+    "deposit": null,
+    "saldo": 4051.91,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45980,
+    "DESCRIPTION": "FRUTERIA HNOS SALGADO RFC:PIVV960610RR4",
+    "withdrawal": -1068.79,
+    "deposit": null,
+    "saldo": 4248.91,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45973,
+    "DESCRIPTION": "COMPRA ORDEN DE PAGO SPEI 0251112 =REFERENCIA CTA/CLABE: 4152313467463795 , BXI SPEI BCO:012 BENEF:Rodrigo Queved (DATO NO VERIF POR ESTA INST), Sin informaci n CVE RASTREO: 38432P06202511124651124412 RFC: ND IVA: . 0 BBVA MEXICO HORA LIQ: 22:54:56Consultar Estatus >",
+    "withdrawal": -100,
+    "deposit": null,
+    "saldo": 5317.7,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45971,
+    "DESCRIPTION": "Retiro de efectivo en cajero Banorte. Retiraste $1,500.00 MXN de tu cuenta **3073 en el cajero de SUC TODOS SANTOS III, LA PAZ, BCS a las 16:56 hrs. El identificador de tu operacion es E4529374D44AAE8D y tu folio es 001164. - N51143",
+    "withdrawal": -1500,
+    "deposit": null,
+    "saldo": 5417.7,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45971,
+    "DESCRIPTION": "GAS PESCADERO RFC:OFC 960320UX2",
+    "withdrawal": -900.02,
+    "deposit": null,
+    "saldo": 6917.7,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "PAGO REFERENCIADO 599732831125 Impuesto Deposito Referenciado",
+    "withdrawal": -4371,
+    "deposit": null,
+    "saldo": 7817.72,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "PAGO REFERENCIADO 599717431125 Impuesto Deposito Referenciado",
+    "withdrawal": -7027,
+    "deposit": null,
+    "saldo": 12188.72,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "002601002511070000505218 SPEI RECIBIDO, BCO:0012 BBVA MEXICO HR LIQ: 12:19:38 DEL CLIENTE CEIBA CORPORACION JA LICIENCE SA DE CV DE LA CLABE 012320001171432300 CON RFC CCJ181128DJ3 CONCEPTO: PAGO A CUENTA DE TERCEROS REFERENCIA: 0711258 CVE RAST: 002601002511070000505218",
+    "withdrawal": null,
+    "deposit": 13836.19,
+    "saldo": 19215.72,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "PAGO REFERENCIADO 599363431125 Impuesto Deposito Referenciado",
+    "withdrawal": -2671,
+    "deposit": null,
+    "saldo": 5379.53,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "PAGO REFERENCIADO 599348531125 Impuesto Deposito Referenciado",
+    "withdrawal": -2673,
+    "deposit": null,
+    "saldo": 8050.53,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "202511074013300000000036463268 SPEI RECIBIDO, BCO:0133 ACTINVER HR LIQ: 09:57:18 DEL CLIENTE YASSER YUSSIF GONZALEZ DE LA CLABE 133320000083996694 CON RFC YUGY931216FK4 CONCEPTO: Pago Noviembre REFERENCIA: 0000001 CVE RAST: 202511074013300000000036463268",
+    "withdrawal": null,
+    "deposit": 8000,
+    "saldo": 10723.53,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "REST TASTE OF ASIA RFC:VAVV910111E85",
+    "withdrawal": -598,
+    "deposit": null,
+    "saldo": 2723.53,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45967,
+    "DESCRIPTION": "ROMEX CERRITOS FERRETE RFC:FRO 0605318G3",
+    "withdrawal": -350.13,
+    "deposit": null,
+    "saldo": 3321.53,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45966,
+    "DESCRIPTION": "COMPRA ORDEN DE PAGO SPEI 0251105 =REFERENCIA CTA/CLABE: 012180015605213962, BXI SPEI BCO:012 BENEF:NO INGRESAD (DATO NO VERIF POR ESTA INST), 5519527417 CVE RASTREO: 3843CP03202511054628416581 RFC: ND IVA: . 0 BBVA MEXICO HORA LIQ: 20:06:58Consultar Estatus >",
+    "withdrawal": -350,
+    "deposit": null,
+    "saldo": 3671.66,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45966,
+    "DESCRIPTION": "COMPRA ORDEN DE PAGO SPEI 0251105 =REFERENCIA CTA/CLABE: 012180029653219483, BXI SPEI BCO:012 BENEF:NO INGRESAD (DATO NO VERIF POR ESTA INST), Daniek Gutierrez Visita CVE RASTREO: 38432P03202511054626690622 RFC: ND IVA: . 0 BBVA MEXICO HORA LIQ: 11:50:45Consultar Estatus >",
+    "withdrawal": -1400,
+    "deposit": null,
+    "saldo": 4021.66,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45964,
+    "DESCRIPTION": "FRESKO LOS CABOS RFC:CCF 121101KQ4",
+    "withdrawal": -280,
+    "deposit": null,
+    "saldo": 5421.66,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45964,
+    "DESCRIPTION": "GAS EMPALME RFC:ESP 0612185S9",
+    "withdrawal": -697.51,
+    "deposit": null,
+    "saldo": 5701.66,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45964,
+    "DESCRIPTION": "TACO FISH RFC:BALJ890114SL6",
+    "withdrawal": -237.6,
+    "deposit": null,
+    "saldo": 6399.17,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45962,
+    "DESCRIPTION": "MBAN01002511030085803665 SPEI RECIBIDO, BCO:0012 BBVA MEXICO HR LIQ: 10:27:53 DEL CLIENTE DIEGO BLANES GARCIA CORS DE LA CLABE 012010028947769765 CON RFC BAGD940316FH6 CONCEPTO: asesoria REFERENCIA: 0810250 CVE RAST: MBAN01002511030085803665",
+    "withdrawal": null,
+    "deposit": 1000,
+    "saldo": 6636.77,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45962,
+    "DESCRIPTION": "COMPRA ORDEN DE PAGO SPEI 0251101 =REFERENCIA CTA/CLABE: 014180200108279627, BXI SPEI BCO:014 BENEF:NO INGRESAD (DATO NO VERIF POR ESTA INST), payro CVE RASTREO: 3843CP06202511014612886927 RFC: ND IVA: . 0 SANTANDER HORA LIQ: 08:00:05Consultar Estatus >",
+    "withdrawal": -250,
+    "deposit": null,
+    "saldo": 5636.77,
+    "Account": "3073",
+    "label": null
+  },
+  {
+    "DATE": 45974,
+    "DESCRIPTION": "316D2C32 2025111200798758 SPEI RECIBIDO, BCO:0106 BANK OF AMERICA HR LIQ: 10:01:57 DEL CLIENTE DE LA CLABE CON RFC CONCEPTO: POP OPERATING EXPENSES REFERENCIA: 9145414 CVE RAST: 316D2C32 2025111200798758",
+    "withdrawal": null,
+    "deposit": 38444.01,
+    "saldo": 77474.31,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45973,
+    "DESCRIPTION": "2025111205354506562023 SPEI RECIBIDO, BCO:0646 STP HR LIQ: 05:35:50 DEL CLIENTE LGEC SA DE CV DE LA CLABE 646180103701100008 CON RFC LGE0308142I4 CONCEPTO: d237f860-0c95-42de-b0db-c097918b7b01 REFERENCIA: 0000011 CVE RAST: 2025111205354506562023",
+    "withdrawal": null,
+    "deposit": 0.01,
+    "saldo": 39030.3,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45973,
+    "DESCRIPTION": "2025111205071425047814 SPEI RECIBIDO, BCO:0646 STP HR LIQ: 05:07:18 DEL CLIENTE LGEC SA DE CV DE LA CLABE 646180103701100008 CON RFC LGE0308142I4 CONCEPTO: 54749f48-bd41-487a-be1e-2efc95baf4f0 REFERENCIA: 0000011 CVE RAST: 2025111205071425047814",
+    "withdrawal": null,
+    "deposit": 0.01,
+    "saldo": 39030.29,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45973,
+    "DESCRIPTION": "FT36K4S2Y7S7 SPEI RECIBIDO, BCO:0110 JP MORGAN HR LIQ: 05:06:39 DEL CLIENTE JPMORGAN CHASE BANK NA DE LA CLABE 110180000776455540 CON RFC XEXX010101000 CONCEPTO: FEES CONSULTANCY EXPENSES REFERENCIA: 2511656 CVE RAST: FT36K4S2Y7S7",
+    "withdrawal": null,
+    "deposit": 3553.38,
+    "saldo": 39030.28,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "COMPRA ORDEN DE PAGO SPEI 0071125 =REFERENCIA CTA/CLABE: 012180015823536081, BXI SPEI BCO:012 BENEF:Frank Perez C (DATO NO VERIF POR ESTA INST), Noviembre CVE RASTREO: 7279CP03202511074633403729 RFC: ND IVA: 000000000000.00 BBVA MEXICO HORA LIQ: 11:52:53Consultar Estatus >",
+    "withdrawal": null,
+    "deposit": null,
+    "saldo": 35476.9,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "COMPRA ORDEN DE PAGO SPEI 0071125 =REFERENCIA CTA/CLABE: 721180100001363353, BXI SPEI BCO:721 BENEF:TERESA HUERT (DATO NO VERIF POR ESTA INST), PAgo Noviembre CVE RASTREO: 7279CP05202511074633380249 RFC: ND IVA: 000000000000.00 albo HORA LIQ: 11:48:32Consultar Estatus >",
+    "withdrawal": null,
+    "deposit": null,
+    "saldo": 54476.9,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "PAGO REFERENCIADO 599342531125 Impuesto Deposito Referenciado",
+    "withdrawal": null,
+    "deposit": null,
+    "saldo": 81076.9,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "PAGO REFERENCIADO 599337631125 Impuesto Deposito Referenciado",
+    "withdrawal": null,
+    "deposit": null,
+    "saldo": 85176.9,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "FQVC2KHPZXCK SPEI RECIBIDO, BCO:0110 JP MORGAN HR LIQ: 08:31:14 DEL CLIENTE JPMORGAN CHASE BANK NA DE LA CLABE 110180000776455540 CON RFC XEXX010101000 CONCEPTO: NATASHA COYLE TAXES FOR SAT 2025 CONSULT REFERENCIA: 6559657 CVE RAST: FQVC2KHPZXCK",
+    "withdrawal": null,
+    "deposit": 24838,
+    "saldo": 89172.9,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "2025110704574222813336 SPEI RECIBIDO, BCO:0646 STP HR LIQ: 04:57:45 DEL CLIENTE LGEC SA DE CV DE LA CLABE 646180103701100008 CON RFC LGE0308142I4 CONCEPTO: 3f52a15e-5d96-4bd1-8ada-69f8f56fba8d REFERENCIA: 0000011 CVE RAST: 2025110704574222813336",
+    "withdrawal": null,
+    "deposit": 0.01,
+    "saldo": 64334.9,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45968,
+    "DESCRIPTION": "2025110704472746715528 SPEI RECIBIDO, BCO:0646 STP HR LIQ: 04:47:33 DEL CLIENTE LGEC SA DE CV DE LA CLABE 646180103701100008 CON RFC LGE0308142I4 CONCEPTO: 3ea002e0-271a-4df9-a257-194129953ebc REFERENCIA: 0000011 CVE RAST: 2025110704472746715528",
+    "withdrawal": null,
+    "deposit": 0.01,
+    "saldo": 64334.89,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45966,
+    "DESCRIPTION": "BNET01002511050040003844 SPEI RECIBIDO, BCO:0012 BBVA MEXICO HR LIQ: 17:17:15 DEL CLIENTE APOLLO UMANA PESCADE RO SA DE CV DE LA CLABE 012040001258391301 CON RFC AUP250912780 CONCEPTO: Contabilidad REFERENCIA: 0511250 CVE RAST: BNET01002511050040003844",
+    "withdrawal": null,
+    "deposit": 20000,
+    "saldo": 64334.88,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45962,
+    "DESCRIPTION": "DEPOSITO DE CUENTA DE TERCEROS 0000251101 DE LA CUENTA 1325346699",
+    "withdrawal": null,
+    "deposit": 4813.7,
+    "saldo": 44334.88,
+    "Account": "0068",
+    "label": null
+  },
+  {
+    "DATE": 45973,
+    "DESCRIPTION": "20251112400140HDH0000491622920 SPEI RECIBIDO, BCO:0014 SANTANDER HR LIQ: 08:51:10 DEL CLIENTE STRIPE PAYMENTS MEXICO S DE RL DE CV DE LA CLABE 014180655048080246 CON RFC SPM1410037E8 CONCEPTO: STRIPE REFERENCIA: 5931651 CVE RAST: 20251112400140HDH0000491622920",
+    "withdrawal": null,
+    "deposit": 1282.18,
+    "saldo": 11755.66,
+    "Account": "7717",
+    "label": null
+  },
+  {
+    "DATE": 45972,
+    "DESCRIPTION": "20251111400140HDH0000485041080 SPEI RECIBIDO, BCO:0014 SANTANDER HR LIQ: 09:35:03 DEL CLIENTE STRIPE PAYMENTS MEXICO S DE RL DE CV DE LA CLABE 014180655048080246 CON RFC SPM1410037E8 CONCEPTO: STRIPE REFERENCIA: 7440380 CVE RAST: 20251111400140HDH0000485041080",
+    "withdrawal": null,
+    "deposit": 2247.84,
+    "saldo": 10473.48,
+    "Account": "7717",
+    "label": null
+  },
+  {
+    "DATE": 45967,
+    "DESCRIPTION": "0320415CARGO DOMICILIACION CGO DOMICILIACION:RADIOMOVIL DIPSA SA DE CV LEYENDA: PAGO SERV CEL CON CTA CHQS x00877179 REF SERV EMISOR:09000887640900 CVE DE RASTREO:202511050700000300722256000000 REF:0320415 RFC RDI841003QJ4 IVA: 0.00",
+    "withdrawal": null,
+    "deposit": null,
+    "saldo": 8225.64,
+    "Account": "7717",
+    "label": null
+  },
+  {
+    "DATE": 45966,
+    "DESCRIPTION": "MBAN01002511050056859771 SPEI RECIBIDO, BCO:0012 BBVA MEXICO HR LIQ: 11:14:48 DEL CLIENTE AARON WARKOV DE LA CLABE 012040004854450193 CON RFC WAAA6112289B4 CONCEPTO: accounting REFERENCIA: 1810250 CVE RAST: MBAN01002511050056859771",
+    "withdrawal": null,
+    "deposit": 3480,
+    "saldo": 8495.84,
+    "Account": "7717",
+    "label": null
+  },
+  {
+    "DATE": 45966,
+    "DESCRIPTION": "20251105400140HDH0000492595230 SPEI RECIBIDO, BCO:0014 SANTANDER HR LIQ: 09:12:00 DEL CLIENTE STRIPE PAYMENTS MEXICO S DE RL DE CV DE LA CLABE 014180655048080246 CON RFC SPM1410037E8 CONCEPTO: STRIPE REFERENCIA: 8122934 CVE RAST: 20251105400140HDH0000492595230",
+    "withdrawal": null,
+    "deposit": 745.94,
+    "saldo": 5015.84,
+    "Account": "7717",
+    "label": null
+  },
+  {
+    "DATE": 45964,
+    "DESCRIPTION": "GASOL T SANTOS RFC:ESP 0612185S9",
+    "withdrawal": null,
+    "deposit": null,
+    "saldo": 4269.9,
+    "Account": "7717",
+    "label": null
+  },
+  {
+    "DATE": 45953,
+    "DESCRIPTION": "STRIPE *UBER TRIP CIUDAD DE MEX MX Referencia 74555465297944134088830",
+    "withdrawal": null,
+    "deposit": 209.96,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45953,
+    "DESCRIPTION": "REST 123 COMIDA TDA CIUDAD DE MEX MX Referencia 74518995296000376988626",
+    "withdrawal": null,
+    "deposit": 832,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45951,
+    "DESCRIPTION": "STRIPE *UBER TRIP CIUDAD DE MEX MX Referencia 74555465295944134080565",
+    "withdrawal": null,
+    "deposit": 49.96,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45951,
+    "DESCRIPTION": "RESTAURANTS GOMCARLU CIUDAD DE MEX MX Referencia 74512985294000814663582",
+    "withdrawal": null,
+    "deposit": 3139.5,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45951,
+    "DESCRIPTION": "MERPAGO*AGREGADOR CIUDAD DE MEX MX Referencia 75063065294003495425595",
+    "withdrawal": null,
+    "deposit": 26400,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45951,
+    "DESCRIPTION": "REST MAQUE ALTAVISTA CIUDAD DE MEX MX Referencia 74064475294000390678966",
+    "withdrawal": null,
+    "deposit": 736,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45947,
+    "DESCRIPTION": "PAYPAL*GODADDYCOM MEXICO CITY MX Referencia 74555465294941437896029",
+    "withdrawal": null,
+    "deposit": 1286.82,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45945,
+    "DESCRIPTION": "GPO NAL PROV MODELO CIUDAD DE MEX MX Referencia 74064685289821491934227",
+    "withdrawal": null,
+    "deposit": 2305.2,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45944,
+    "DESCRIPTION": "PAYPAL*SPOTIFYP3B7B8E MEXICO CITY MX Referencia 74555465291941437893938",
+    "withdrawal": null,
+    "deposit": 139,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45941,
+    "DESCRIPTION": "AMAZON MX DIGITAL CIUDAD DE MEX MX Referencia 74518995284276979791062",
+    "withdrawal": null,
+    "deposit": 199,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45936,
+    "DESCRIPTION": "AMAZON MX DIGITAL CIUDAD DE MEX MX Referencia 74518995279629879791060",
+    "withdrawal": null,
+    "deposit": 98.9,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45935,
+    "DESCRIPTION": "AMAZON MX DIGITAL CIUDAD DE MEX MX Referencia 74518995278696579791063",
+    "withdrawal": null,
+    "deposit": 249,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45935,
+    "DESCRIPTION": "AMAZON MX CIUDAD DE MEX MX Referencia 74518995278669479791129",
+    "withdrawal": null,
+    "deposit": 50,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45934,
+    "DESCRIPTION": "MERPAGO*2PRODUCTOS CIUDAD DE MEX MX Referencia 74512985277831488477474",
+    "withdrawal": null,
+    "deposit": 2677.86,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45934,
+    "DESCRIPTION": "AMAZON PRIME CIUDAD DE MEX MX Referencia 74518995277747883537667",
+    "withdrawal": null,
+    "deposit": 99,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45932,
+    "DESCRIPTION": "PAGO BANCA DIGITAL / SUCURSAL, GRACIAS. Referencia 7451899527638433927603",
+    "withdrawal": null,
+    "deposit": null,
+    "saldo": 15233.83,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45931,
+    "DESCRIPTION": "AMAZON MX DIGITAL CIUDAD DE MEX MX Referencia 74518995274562579791061",
+    "withdrawal": null,
+    "deposit": 18.47,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45931,
+    "DESCRIPTION": "PAYU*GOOGLE CLOUDS CIUDAD DE MEX MX Referencia 74415675275539607415666",
+    "withdrawal": null,
+    "deposit": 13.89,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45931,
+    "DESCRIPTION": "PAYU*GOOGLE CLOUDS CIUDAD DE MEX MX Referencia 74415675275539606422945",
+    "withdrawal": null,
+    "deposit": 1948.8,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45930,
+    "DESCRIPTION": "PAYPAL*DIGITALOCEA MEXICO CITY MX Referencia 74555465275941437899257",
+    "withdrawal": null,
+    "deposit": 601.47,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45929,
+    "DESCRIPTION": "AMAZON MX DIGITAL CIUDAD DE MEX MX Referencia 74518995272596479791062",
+    "withdrawal": null,
+    "deposit": 25,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45981,
+    "DESCRIPTION": "CURSOR USAGE NOV CURSOR.COM USA Referencia 24011345324100101301797",
+    "withdrawal": null,
+    "deposit": 379.35,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45980,
+    "DESCRIPTION": "CURSOR, AI POWERED IDE CURSOR.COM USA Referencia 24011345323100020586636",
+    "withdrawal": null,
+    "deposit": 369.3,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45975,
+    "DESCRIPTION": "GPO NAL PROV MODELO CIUDAD DE MEX MX Referencia 74064685319821491938446",
+    "withdrawal": null,
+    "deposit": 2646.68,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45978,
+    "DESCRIPTION": "OPENROUTER, INC OPENROUTER.AI USA Referencia 24492165321100064249754",
+    "withdrawal": null,
+    "deposit": 198.91,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45975,
+    "DESCRIPTION": "PAYPAL*SPOTIFYP3C68F2 MEXICO CITY MX Referencia 74555465319941437895048",
+    "withdrawal": null,
+    "deposit": 139,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45974,
+    "DESCRIPTION": "CURSOR USAGE MID NOV CURSOR.COM USA Referencia 24011345318100015630917",
+    "withdrawal": null,
+    "deposit": 735.06,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45973,
+    "DESCRIPTION": "CURSOR USAGE OCT CURSOR.COM USA Referencia 24011345316100098279337",
+    "withdrawal": null,
+    "deposit": 35.2,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45965,
+    "DESCRIPTION": "AMAZON PRIME CIUDAD DE MEX MX Referencia 74518995308535183537666",
+    "withdrawal": null,
+    "deposit": 99,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45965,
+    "DESCRIPTION": "CURSOR USAGE MID NOV CURSOR.COM USA Referencia 24011345308100038113992",
+    "withdrawal": null,
+    "deposit": 374.12,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45962,
+    "DESCRIPTION": "PAYU*GOOGLE CLOUDS CIUDAD DE MEX MX Referencia 74415675307543093017640",
+    "withdrawal": null,
+    "deposit": 5.89,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45962,
+    "DESCRIPTION": "PAYU*GOOGLE CLOUDS CIUDAD DE MEX MX Referencia 74415675307543093017632",
+    "withdrawal": null,
+    "deposit": 67.89,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45962,
+    "DESCRIPTION": "PAYU*GOOGLE CLOUDS CIUDAD DE MEX MX Referencia 74415675307543092842196",
+    "withdrawal": null,
+    "deposit": 1948.8,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45962,
+    "DESCRIPTION": "SORIANA 599 TEZAL LOS CABOS BCS MX Referencia 74049385306612906144502",
+    "withdrawal": null,
+    "deposit": 2001.62,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45961,
+    "DESCRIPTION": "PAYPAL*DIGITALOCEA MEXICO CITY MX Referencia 74555465306941437898690",
+    "withdrawal": null,
+    "deposit": 607.68,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45958,
+    "DESCRIPTION": "PAGO BANCA DIGITAL / SUCURSAL, GRACIAS. Referencia 7451899530138433930102",
+    "withdrawal": null,
+    "deposit": null,
+    "saldo": 41079.83,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45956,
+    "DESCRIPTION": "SAN JOSE PARKNFLY LOS CABOS BCS MX Referencia 74555465300941927059056",
+    "withdrawal": null,
+    "deposit": 1045.85,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45956,
+    "DESCRIPTION": "HOTEL FA CUERNAVACA XOCHITEPEC MX Referencia 74049385300617234440080",
+    "withdrawal": null,
+    "deposit": 821.1,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  },
+  {
+    "DATE": 45955,
+    "DESCRIPTION": "HOTEL FA CUERNAVACA XOCHITEPEC MX Referencia 74049385299617234445603",
+    "withdrawal": null,
+    "deposit": 787.75,
+    "saldo": null,
+    "Account": "9534",
+    "label": null
+  }
+]
