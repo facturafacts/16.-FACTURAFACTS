@@ -22,7 +22,9 @@ FACTURAFACTS/
 │   └── CLASP_GUIDE.md       # (New: Deployment guide)
 ├── ingest/  # Drop inputs here (e.g., BD_v3.xlsx for migration)
 │   ├── 02. BD_V2.xlsx
-│   └── shredder.js  # Ingestion scripts
+│   ├── shredder.js  # Ingestion scripts
+│   ├── remote_loader.js # Pull from Google Sheets
+│   └── push_mirror.js   # Push to Google Sheets
 ├── local_sim/  # Simulation logic
 │   ├── logic.js
 │   ├── MockData.js
@@ -56,7 +58,23 @@ We use **Clasp (Command Line Apps Script Projects)** to sync code between this r
 
 For setup instructions, see `documentation/CLASP_GUIDE.md`.
 
-## 3. Repository Function Catalog
+## 3. Remote Sync & Push (Data)
+
+We use **Node.js scripts** to sync data between the local JSON mirror and the live Google Sheet.
+
+### A. Sync (Pull from Sheet)
+This updates your local `data_mirror/` with the latest live data.
+```bash
+npm run sync
+```
+
+### B. Push (Overwrite Sheet)
+**⚠️ WARNING:** This overwrites the live Google Sheet with your local JSON data. Use only for initialization or bulk fixes.
+```bash
+npm run push
+```
+
+## 4. Repository Function Catalog
 
 This section documents the Node.js tools available in the repository for data ingestion, transformation, and simulation.
 

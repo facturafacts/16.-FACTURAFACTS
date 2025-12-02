@@ -24,3 +24,10 @@ When the User requests a change (e.g., "Add currency support" or "Align with Doc
 
 - Remind to use Git for versioning (branches/tags) to keep things robust/simple.
 - Avoid creating scattered scripts—centralize in /ingest.
+
+### 4. Cycle Completion (Promotion)
+Once a new version (e.g., `output/BD_v4.xlsx`) is generated and verified:
+
+1.  **Archive:** Delete the old master from `ingest/` (or move to an `archive/` folder if backup is desired).
+2.  **Promote:** Move the new file from `output/BD_v4.xlsx` to `ingest/BD_v4.xlsx`.
+3.  **Reset:** This new file is now the Source of Truth. The cycle begins again.

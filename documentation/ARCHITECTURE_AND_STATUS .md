@@ -145,8 +145,6 @@ The system lives in a single Google Sheet backed by Google Apps Script (Deployab
 
 PLEASE ENSURE THAT GIVEN OUR COLUMNS IN THE WHOLE SHEET, WE HAVE OPTIONS FOR ALL THE ONES THAT NEED (DIFFERENT COLUMS CAN SHARE THE SAME OPTIONS LIKE YES / NO TYPES ACTIVE / INACTIVE)
 
-
-
 ---
 
 ## 💻 4. SCRIPT FUNCTION CATALOG
@@ -159,14 +157,16 @@ PLEASE ENSURE THAT GIVEN OUR COLUMNS IN THE WHOLE SHEET, WE HAVE OPTIONS FOR ALL
 
 ### 🟡 Operations Engine (The Controller)
 
-cOMMENT, WHEN THE MONTHLY GENERATION RUNS, THERE IS NO FORMAT APPLIED TO THE SHEET
-COMMENT - IT WOULD BE GOOD TO APPLY THE SAME FORMAT TO ALL THE HEADERS OF THE SHEETS. DEEP SILVERISH BLUE WITH WHITE BOLD MONSERRAT LETTERS. (A FUNCTION WITH AN OPTION TO APPLY FORMAT TO HEADERS WOULD BE GOOD JUST TO BE ABLE TO APPLY AT ANY TIME)
-
 - **`OpsEngine.runMonthlyGeneration()`**: Orchestrator. Checks sheet structure -> Fetch Data -> Filter Active/Due -> Write to Tracker.
 - **`OpsEngine.runAdHocCreation()`**: Handles manual one-off task creation via UI prompts.
 - **`OpsEngine.ensureStructure(sheet)`**: Verifies `WORK_TRACKER` exists and has correct headers. Creates them if missing.
 - **`OpsEngine.protectTracker(sheet)`**: Freezes top row, protects the sheet structure, but whitelists "Step" columns for user editing.
 - **`Utils.getSheetDataAsObj(sheet)`**: Robustness helper that reads columns by name, not index.
+
+### 🔵 Format Engine (UI & UX)
+
+- **`FormatEngine.applyHeaderStyle(sheet)`**: Applies standard style (Blue-Grey #546E7A, White, Bold, Montserrat) to the first row.
+- **`FormatEngine.applyGlobalStyles()`**: Iterates through ALL sheets and applies the header style. Triggered via Menu.
 
 ### 🔴 Finance Hub Functions (Planned)
 
