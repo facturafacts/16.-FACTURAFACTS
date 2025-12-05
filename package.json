@@ -1,20 +1,18 @@
 {
   "name": "16.-facturafacts",
-  "version": "1.0.0",
-  "main": "index.js",
+  "version": "2.0.0",
+  "description": "Google Apps Script ERP with Python Workbench",
   "scripts": {
-    "migrate": "node ingest/migrator.js",
-    "sync": "node ingest/remote_loader.js",
-    "push": "node ingest/push_mirror.js"
+    "sync": "python workbench/sync.py",
+    "pull:mirror": "python workbench/sync.py",
+    "push:mirror": "python workbench/push.py",
+    "push:code": "clasp push",
+    "push:both": "npm run push:code && npm run push:mirror",
+    "push": "echo 'Error: Use push:code, push:mirror, or push:both' && exit 1"
   },
-  "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
-  "dependencies": {
-    "csv-parse": "^6.1.0",
-    "csv-stringify": "^6.6.0",
-    "googleapis": "^144.0.0",
-    "xlsx": "^0.18.5"
+  "devDependencies": {
+    "@google/clasp": "^2.4.2"
   }
 }

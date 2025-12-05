@@ -1,13 +1,14 @@
 /**
  * ------------------------------------------------------------------
- * FACTURA FACTS - MASTER SCRIPT
+ * FACTURA FACTS - FINANCIAL ENGINE
  * ------------------------------------------------------------------
  * 
  * SECTIONS:
  * 1. MENU & TRIGGERS
- * 2. OPS ENGINE (Task Generation)
- * 3. UTILITIES (Helper Functions)
- * 4. FORMAT ENGINE (Styling)
+ * 2. UTILITIES (Helper Functions)
+ * 3. FORMAT ENGINE (Styling & Validation)
+ * 4. XML ENGINE (Invoice Processing)
+ * 5. RULES ENGINE (Auto-Categorization)
  */
 
 // ==========================================
@@ -20,224 +21,89 @@
 function onOpen() {
   const ui = SpreadsheetApp.getUi();
   ui.createMenu('FacturaFacts')
-    .addItem('Generate Monthly To-Dos', 'generateMonthlyTodos')
-    .addItem('Create Ad-Hoc Todo', 'createAdHocTodo')
+    .addItem('📄 Process XMLs from Drive', 'runXmlProcessor')
+    .addItem('🏷️ Auto-Categorize', 'runAutoCategorize')
     .addSeparator()
-    .addItem('Re-Apply Header Styles', 'formatAllHeaders')
+    .addItem('🎨 Apply Header Styles', 'applyStylesOnly')
+    .addItem('🔄 Refresh Dropdowns', 'applyValidationsOnly')
+    .addSeparator()
+    .addItem('❌ Remove Validation', 'removeValidationPrompt')
     .addToUi();
 }
 
 /**
- * Wrapper function to trigger the monthly generation process.
- * This is the function mapped to the menu item.
+ * Wrapper: Apply Only Styles
  */
-function generateMonthlyTodos() {
-  OpsEngine.runMonthlyGeneration();
+function applyStylesOnly() {
+  FormatEngine.applyGlobalStyles(true, false);
 }
 
 /**
- * Wrapper function to trigger the ad-hoc task creation process.
- * This is the function mapped to the menu item.
+ * Wrapper: Apply Only Validations
  */
-function createAdHocTodo() {
-  OpsEngine.runAdHocCreation();
+function applyValidationsOnly() {
+  FormatEngine.applyGlobalStyles(false, true);
 }
 
 /**
- * Wrapper function to trigger the global header formatting.
+ * Wrapper: Remove Validation Prompt
  */
-function formatAllHeaders() {
-  FormatEngine.applyGlobalStyles();
-}
-
-
-// ==========================================
-// 2. OPS ENGINE
-// ==========================================
-
-/**
- * Operations Engine Logic
- * Handles the core logic for generating tasks and managing the WORK_TRACKER.
- */
-const OpsEngine = {
+function removeValidationPrompt() {
+  const ui = SpreadsheetApp.getUi();
+  const sheet = SpreadsheetApp.getActiveSheet();
   
-  /**
-   * Main function to generate monthly to-dos based on active subscriptions.
-   */
-  runMonthlyGeneration: function() {
-    const ss = SpreadsheetApp.getActiveSpreadsheet();
-    const ui = SpreadsheetApp.getUi();
-    
-    try {
-      // 1. Read Subscriptions
-      const subSheet = ss.getSheetByName('SUBSCRIPTIONS');
-      if (!subSheet) throw new Error('SUBSCRIPTIONS sheet not found.');
+  const result = ui.prompt(
+      'Remove Validation',
+      'Enter Column Letter (e.g., E) or Index (e.g., 5):',
+      ui.ButtonSet.OK_CANCEL
+  );
+  
+  if (result.getSelectedButton() == ui.Button.OK) {
+      const input = result.getResponseText().toUpperCase().trim();
+      let colIndex = 0;
       
-      const subsData = Utils.getSheetDataAsObj(subSheet);
+      if (!input) return;
 
-      // 1b. Read Clients
-      const clientSheet = ss.getSheetByName('CLIENTS');
-      const clientMap = {};
-      if (clientSheet) {
-        const clients = Utils.getSheetDataAsObj(clientSheet);
-        clients.forEach(c => {
-          clientMap[c['ID']] = c['LEGAL_NAME'] || c['ID'];
-        });
+      // Handle Letter vs Number
+      if (isNaN(input)) {
+          let column = 0, length = input.length;
+          for (let i = 0; i < length; i++) {
+              column += (input.charCodeAt(i) - 64) * Math.pow(26, length - i - 1);
+          }
+          colIndex = column;
+      } else {
+          colIndex = parseInt(input);
       }
       
-      // 2. Filter for Active and Due
-      const tasksToCreate = subsData.filter(sub => {
-        return sub['STATUS'] === 'Active' && this.isDue(sub);
-      });
-      
-      if (tasksToCreate.length === 0) {
-        ui.alert('No tasks due for generation.');
-        return;
+      if (colIndex > 0 && colIndex <= sheet.getMaxColumns()) {
+          const lastRow = sheet.getMaxRows();
+          if (lastRow > 1) {
+              // Clear validation from Row 2 downwards
+              sheet.getRange(2, colIndex, lastRow - 1).clearDataValidations();
+              ui.alert(`✅ Validation removed from Column ${input}.`);
+          }
+      } else {
+          ui.alert('❌ Invalid column.');
       }
-      
-      // 3. Prepare WORK_TRACKER (Create/Validate Headers + Protection + Format)
-      let trackerSheet = ss.getSheetByName('WORK_TRACKER');
-      if (!trackerSheet) {
-        trackerSheet = ss.insertSheet('WORK_TRACKER');
-      }
-      
-      // Ensure headers and structure exist
-      this.ensureStructure(trackerSheet);
-      
-      // 4. Write to WORK_TRACKER
-      tasksToCreate.forEach(task => {
-        this.appendTaskRow(trackerSheet, task, clientMap);
-      });
-
-      // 5. Re-apply protection after writing
-      this.protectTracker(trackerSheet);
-      
-      ui.alert(`Generated ${tasksToCreate.length} tasks.`);
-      
-    } catch (e) {
-      console.error(e);
-      ui.alert('Error generating tasks: ' + e.message);
-    }
-  },
-
-  /**
-   * Logic for creating a single ad-hoc task via user prompt.
-   */
-  runAdHocCreation: function() {
-    const ui = SpreadsheetApp.getUi();
-    const response = ui.prompt('Create Ad-Hoc Task', 'Enter Client Name:', ui.ButtonSet.OK_CANCEL);
-    
-    if (response.getSelectedButton() == ui.Button.OK) {
-      const clientName = response.getResponseText();
-      const ss = SpreadsheetApp.getActiveSpreadsheet();
-      
-      let trackerSheet = ss.getSheetByName('WORK_TRACKER');
-      if (!trackerSheet) {
-        trackerSheet = ss.insertSheet('WORK_TRACKER');
-        this.ensureStructure(trackerSheet);
-      }
-
-      const today = new Date();
-      trackerSheet.appendRow([
-        `AD-HOC-${today.getTime()}`,      // ID
-        'Ad-Hoc',                         // Type
-        clientName,                       // Client
-        today.getMonth() + 1,             // Month
-        today.getFullYear(),              // Year
-        // DEADLINE, DELEGATE left blank
-        '', '', 
-        // Steps default to N/A or blank? Let's leave blank for ad-hoc
-        '', '', '', '', '', '', '', '', '' 
-      ]);
-    }
-  },
-
-  /**
-   * Ensures the WORK_TRACKER sheet has the correct headers and formatting.
-   */
-  ensureStructure: function(sheet) {
-    const headers = [
-      'ID', 'TYPE', 'CLIENT', 'MONTH', 'YEAR', 'DEADLINE', 'DELEGATE',
-      'INFORMACION', 'DETERMINACION', 'POLIZAS', 'DRIVE', 'FACTURA', 
-      'UNDECIDED_1', 'UNDECIDED_2', 'UNDECIDED_3', 'UNDECIDED_4'
-    ];
-
-    const currentHeaders = sheet.getRange(1, 1, 1, headers.length).getValues()[0];
-    const headersMatch = headers.every((h, i) => currentHeaders[i] === h);
-
-    if (!headersMatch) {
-      // Set Headers
-      sheet.getRange(1, 1, 1, headers.length).setValues([headers]);
-    }
-    
-    // Apply Style (Always, to ensure consistency)
-    FormatEngine.applyHeaderStyle(sheet);
-    FormatEngine.setColumnWidths(sheet);
-    FormatEngine.applyCheckboxes(sheet);
-    sheet.setFrozenRows(1);
-  },
-
-  /**
-   * Protects the sheet structure while allowing edits to checklist columns.
-   */
-  protectTracker: function(sheet) {
-    const protection = sheet.getProtections(SpreadsheetApp.ProtectionType.SHEET)[0] || sheet.protect();
-    protection.setDescription('Protected System Sheet');
-    
-    // Define editable ranges (Checklist columns H onwards)
-    // Columns 8 to 16 (H to P) are the steps.
-    const lastRow = sheet.getMaxRows();
-    if (lastRow > 1) {
-      const checklistRange = sheet.getRange(2, 8, lastRow - 1, 9); // Rows 2+, Cols 8-16
-      protection.setUnprotectedRanges([checklistRange]);
-    }
-    
-    // Ensure only owner can edit the rest
-    const me = Session.getEffectiveUser();
-    protection.addEditor(me);
-    if (protection.canDomainEdit()) {
-      protection.setDomainEdit(false);
-    }
-  },
-
-  // --- Helpers ---
-
-  /**
-   * Determines if a subscription is due for the current month.
-   */
-  isDue: function(sub) {
-    const freq = sub['FREQUENCY'];
-    if (freq === 'Monthly') return true;
-    if (freq === 'Yearly') {
-      // Check if NEXT_DUE month matches current month
-      const nextDue = new Date(sub['NEXT_DUE']);
-      const today = new Date();
-      return nextDue.getMonth() === today.getMonth() && nextDue.getFullYear() === today.getFullYear();
-    }
-    return false;
-  },
-
-  /**
-   * Appends a formatted row to the tracker sheet based on the subscription object.
-   */
-  appendTaskRow: function(sheet, sub, clientMap) {
-    const today = new Date();
-    const clientName = clientMap && clientMap[sub['CLIENT_ID']] ? clientMap[sub['CLIENT_ID']] : sub['CLIENT_ID'];
-
-    const rowData = [
-      `D-${today.getMonth()+1}-${sub['SUB_ID']}`, // ID
-      'Monthly',                                   // Type
-      clientName,                                  // Client
-      today.getMonth() + 1,                        // Month
-      today.getFullYear(),                         // Year
-      // ... Map other columns from sub to tracker structure
-    ];
-    sheet.appendRow(rowData);
   }
-};
+}
+
+/**
+ * Wrapper: Process XMLs
+ */
+function runXmlProcessor() {
+  XmlEngine.processPendingXmls();
+}
+
+/**
+ * Wrapper: Auto-Categorize
+ */
+function runAutoCategorize() {
+  RulesEngine.autoCategorize();
+}
 
 // ==========================================
-// 3. UTILITIES
+// 2. UTILITIES
 // ==========================================
 
 /**
@@ -275,11 +141,62 @@ const Utils = {
     const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0];
     const index = headers.indexOf(headerName);
     return index >= 0 ? index + 1 : -1;
+  },
+
+  /**
+   * Reads the CATALOG sheet (Columnar Layout) and returns a map of options.
+   * Row 1 = Category Name (e.g., FREQUENCY)
+   * Rows 2+ = Options
+   * Returns: { 'FREQUENCY': ['Monthly', 'Annually'], 'STATUS': ['Active', ...] }
+   */
+  getCatalogOptions: function(ss) {
+    const catSheet = ss.getSheetByName('CATALOG');
+    if (!catSheet) return {};
+    
+    const lastCol = catSheet.getLastColumn();
+    const lastRow = catSheet.getLastRow();
+    if (lastCol < 1 || lastRow < 2) return {};
+
+    // Get all values: Headers (Row 1) + Data
+    const values = catSheet.getRange(1, 1, lastRow, lastCol).getValues();
+    const headers = values[0]; // Row 1
+    
+    const options = {};
+    
+    headers.forEach((header, colIndex) => {
+      if (!header) return;
+      
+      // Get all values in this column, filter out empty ones and duplicates
+      // Using Set to remove duplicates if user typed same option twice
+      const colValues = values.slice(1).map(row => row[colIndex]).filter(cell => cell !== "" && cell != null);
+      const uniqueValues = [...new Set(colValues)];
+      
+      if (uniqueValues.length > 0) {
+        options[header.toUpperCase()] = uniqueValues;
+      }
+    });
+    
+    return options;
+  },
+
+  /**
+   * Reads the RULES sheet and returns a list of unique Supplier Names.
+   */
+  getSupplierList: function(ss) {
+    const sheet = ss.getSheetByName('RULES');
+    if (!sheet) return [];
+    
+    const data = this.getSheetDataAsObj(sheet);
+    if (data.length === 0) return [];
+
+    // Extract SUPPLIER_NAME, filter empty, unique
+    const names = data.map(r => r['SUPPLIER_NAME']).filter(n => n);
+    return [...new Set(names)].sort();
   }
 };
 
 // ==========================================
-// 4. FORMAT ENGINE
+// 3. FORMAT ENGINE
 // ==========================================
 
 /**
@@ -291,7 +208,7 @@ const FormatEngine = {
    * The Official Header Style Definition.
    */
   STYLE: {
-    BACKGROUND: '#546E7A', // Deep Silverish Blue (Blue-Grey 600)
+    BACKGROUND: '#0D202F', // Navy (Primary Brand Color)
     FONT_COLOR: '#FFFFFF', // White
     FONT_FAMILY: 'Montserrat',
     FONT_WEIGHT: 'bold',
@@ -317,97 +234,570 @@ const FormatEngine = {
   },
 
   /**
-   * Sets standard column widths for the WORK_TRACKER sheet.
-   * @param {GoogleAppsScript.Spreadsheet.Sheet} sheet
+   * Helper to apply validation to a specific column based on a list.
+   * Now allows invalid input (Open-Ended).
    */
-  setColumnWidths: function(sheet) {
-    // Only apply to WORK_TRACKER for now to avoid messing up other tables
-    if (sheet.getName() !== 'WORK_TRACKER') return;
-
-    sheet.setColumnWidth(1, 120); // ID
-    sheet.setColumnWidth(2, 80);  // TYPE
-    sheet.setColumnWidth(3, 300); // CLIENT (Wide)
-    sheet.setColumnWidth(4, 50);  // MONTH
-    sheet.setColumnWidth(5, 60);  // YEAR
-    sheet.setColumnWidth(6, 100); // DEADLINE
-    sheet.setColumnWidth(7, 100); // DELEGATE
-    // Steps (H to P -> 8 to 16)
-    for (let i = 8; i <= 16; i++) {
-      sheet.setColumnWidth(i, 40); // Narrow for checkbox
-    }
-  },
-
-  /**
-   * Applies checkbox validation to the step columns (8-16).
-   * @param {GoogleAppsScript.Spreadsheet.Sheet} sheet
-   */
-  applyCheckboxes: function(sheet) {
-    if (sheet.getName() !== 'WORK_TRACKER') return;
-
+  applyDropdown: function(sheet, colIndex, list) {
     const lastRow = sheet.getMaxRows();
-    if (lastRow < 2) return; // No data
-
-    // Columns 8 to 16 are the steps
-    const range = sheet.getRange(2, 8, lastRow - 1, 9);
+    if (lastRow < 2) return;
     
-    // Create Checkbox Validation
+    const range = sheet.getRange(2, colIndex, lastRow - 1, 1);
     const rule = SpreadsheetApp.newDataValidation()
-      .requireCheckbox()
-      .setAllowInvalid(false)
+      .requireValueInList(list, true)
+      .setAllowInvalid(true) // Allow custom values
       .build();
-      
-    range.setDataValidation(rule);
-    
-    // Optional: Center align the checkboxes
-    range.setHorizontalAlignment("center");
-  },
-
-  /**
-   * Applies dropdown validation to the SUBSCRIPTIONS sheet for Frequency.
-   * @param {GoogleAppsScript.Spreadsheet.Sheet} sheet
-   */
-  applySubscriptionValidation: function(sheet) {
-    if (sheet.getName() !== 'SUBSCRIPTIONS') return;
-
-    const lastRow = sheet.getMaxRows();
-    if (lastRow < 2) return; // No data
-
-    // Column H (8) is FREQUENCY
-    const range = sheet.getRange(2, 8, lastRow - 1, 1);
-
-    // Create Dropdown Validation
-    const rule = SpreadsheetApp.newDataValidation()
-      .requireValueInList(['Monthly', 'Yearly'], true) // true = show dropdown arrow
-      .setAllowInvalid(false)
-      .build();
-
     range.setDataValidation(rule);
   },
 
   /**
    * Iterates through ALL sheets in the spreadsheet and applies the header style.
+   * @param {boolean} doStyles - Whether to apply colors/fonts
+   * @param {boolean} doValidation - Whether to apply dropdowns
    */
-  applyGlobalStyles: function() {
+  applyGlobalStyles: function(doStyles = true, doValidation = true) {
     const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const catalog = Utils.getCatalogOptions(ss); // Fetch Catalog Options dynamically
+    
     const sheets = ss.getSheets();
     const ui = SpreadsheetApp.getUi();
     let count = 0;
 
     sheets.forEach(sheet => {
-      this.applyHeaderStyle(sheet);
       
-      // Apply specific validations based on sheet name
-      if (sheet.getName() === 'WORK_TRACKER') {
-        this.setColumnWidths(sheet);
-        this.applyCheckboxes(sheet);
+      // 1. Apply Styles
+      if (doStyles) {
+        this.applyHeaderStyle(sheet);
       }
-      if (sheet.getName() === 'SUBSCRIPTIONS') {
-        this.applySubscriptionValidation(sheet);
+      
+      // 2. Apply Validations
+      if (doValidation) {
+          
+          if (sheet.getName() === 'SUBSCRIPTIONS') {
+            // Apply Dynamic Validations from Catalog if available
+            
+            // FREQUENCY
+            if (catalog['FREQUENCY']) {
+                const colIdx = Utils.getColumnIndex(sheet, 'FREQUENCY');
+                if (colIdx > 0) this.applyDropdown(sheet, colIdx, catalog['FREQUENCY']);
+            }
+            
+            // STATUS
+            if (catalog['STATUS']) {
+                const colIdx = Utils.getColumnIndex(sheet, 'STATUS');
+                if (colIdx > 0) this.applyDropdown(sheet, colIdx, catalog['STATUS']);
+            }
+          }
+          
+          // --- BANK REGISTER VALIDATION ---
+          if (sheet.getName() === 'BANK_REGISTER') {
+             // 1. Supplier Dropdown
+             const supplierList = Utils.getSupplierList(ss);
+             const supCol = Utils.getColumnIndex(sheet, 'SUPPLIER');
+             if (supCol > 0 && supplierList.length > 0) {
+                 this.applyDropdown(sheet, supCol, supplierList);
+             }
+             
+             // 2. Category Dropdown (Consolidated Expense + Income + Transfer)
+             const expenseCats = catalog['EXPENSE_CATEGORIES'] || [];
+             const incomeCats = catalog['INCOME_CATEGORIES'] || [];
+             
+             const allCats = [...expenseCats, ...incomeCats, 'Transfer', 'Uncategorized'];
+             
+             const catCol = Utils.getColumnIndex(sheet, 'CATEGORY');
+             if (catCol > 0) {
+                 this.applyDropdown(sheet, catCol, allCats);
+             }
+             
+             const typeCol = Utils.getColumnIndex(sheet, 'TYPE');
+             if (typeCol > 0) {
+                 this.applyDropdown(sheet, typeCol, ['Expense', 'Income', 'Transfer']);
+             }
+          }
       }
 
       count++;
     });
 
-    ui.alert(`Applied styles and validations to ${count} sheets.`);
+    let message = "Done.";
+    if (doStyles && doValidation) message = `Applied styles & validations to ${count} sheets.`;
+    else if (doStyles) message = `Applied header styles to ${count} sheets.`;
+    else if (doValidation) message = `Refreshed dropdowns for ${count} sheets.`;
+
+    ui.alert(message);
+  }
+};
+
+// ==========================================
+// 4. XML ENGINE
+// ==========================================
+
+const XmlEngine = {
+  
+  // ⚙️ CONFIGURATION: PASTE YOUR FOLDER ID HERE
+  DROP_FOLDER_ID: '1IFl4oBFhPpIvzXwZiq7P1Za5cqeoXcBo', 
+
+  /**
+   * Main function to scan Drive folder and ingest XMLs.
+   * Recursively scans subfolders.
+   * Detects "CANCELAD" in folder names.
+   */
+  processPendingXmls: function() {
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const ui = SpreadsheetApp.getUi();
+    
+    // 1. Setup INVOICES sheet (Headers)
+    let invSheet = ss.getSheetByName('INVOICES');
+    const headers = [
+      'UUID', 'FILENAME', 'DATE', 'TYPE', 'ISSUER_RFC', 'ISSUER_NAME', 
+      'RECEIVER_RFC', 'RECEIVER_NAME', 'SUBTOTAL', 'IVA_TRAS', 'IVA_RET', 'ISR_RET', 
+      'TOTAL', 'CURRENCY', 'EXCHANGE_RATE', 'RELATED_UUID', 'PAYMENT_DATE', 'STATUS'
+    ];
+
+    if (!invSheet) {
+      invSheet = ss.insertSheet('INVOICES');
+      invSheet.getRange(1, 1, 1, headers.length).setValues([headers]);
+      FormatEngine.applyHeaderStyle(invSheet);
+      invSheet.setFrozenRows(1);
+    } else if (invSheet.getLastRow() === 0) {
+      // Sheet exists but is empty -> Write Headers
+      invSheet.getRange(1, 1, 1, headers.length).setValues([headers]);
+      FormatEngine.applyHeaderStyle(invSheet);
+      invSheet.setFrozenRows(1);
+    }
+
+    // 2. Setup INVOICE_ITEMS sheet (Details)
+    let itemSheet = ss.getSheetByName('INVOICE_ITEMS');
+    const itemHeaders = [
+      'UUID', 'LINE_NUM', 'CLAVE_PROD', 'DESCRIPTION', 'UNIT', 
+      'QUANTITY', 'UNIT_PRICE', 'AMOUNT', 'DISCOUNT'
+    ];
+
+    if (!itemSheet) {
+      itemSheet = ss.insertSheet('INVOICE_ITEMS');
+      itemSheet.getRange(1, 1, 1, itemHeaders.length).setValues([itemHeaders]);
+      FormatEngine.applyHeaderStyle(itemSheet);
+      itemSheet.setFrozenRows(1);
+    } else if (itemSheet.getLastRow() === 0) {
+      itemSheet.getRange(1, 1, 1, itemHeaders.length).setValues([itemHeaders]);
+      FormatEngine.applyHeaderStyle(itemSheet);
+      itemSheet.setFrozenRows(1);
+    }
+
+    // 3. Build Index of Existing UUIDs (To prevent header duplicates)
+    const lastRow = invSheet.getLastRow();
+    const uuidMap = new Map(); // Key: UUID, Value: Row Index
+    if (lastRow > 1) {
+      const uuidData = invSheet.getRange(2, 1, lastRow - 1, 1).getValues();
+      uuidData.forEach((r, i) => {
+        if(r[0]) uuidMap.set(r[0], i + 2); // Store 1-based row index
+      });
+    }
+    
+    // We also track existing items to avoid partial duplicates? 
+    // For simplicity, if the header exists, we assume items exist too.
+    // If we update Status, we don't touch items.
+
+    // 4. Get Configured Folders
+    if (!this.DROP_FOLDER_ID || this.DROP_FOLDER_ID.includes('PASTE')) {
+      ui.alert('⚠️ Configuration Missing: Please add your XML Folder IDs in the Script.');
+      return;
+    }
+
+    try {
+      const dropFolder = DriveApp.getFolderById(this.DROP_FOLDER_ID);
+      
+      // 5. Recursive Scan
+      let stats = { count: 0, duplicates: 0, updated: 0, items: 0 };
+      const newHeaders = [];
+      const newItems = [];
+
+      // Pass uuidMap instead of existingUuids set
+      this.scanFolderRecursively(dropFolder, newHeaders, newItems, uuidMap, stats, invSheet);
+      
+      // 6. Sort Headers by Date (Column 3)
+      newHeaders.sort((a, b) => {
+        const dateA = new Date(a[2]);
+        const dateB = new Date(b[2]);
+        return dateA - dateB;
+      });
+
+      // 7. Bulk Write
+      if (newHeaders.length > 0) {
+        invSheet.getRange(lastRow + 1, 1, newHeaders.length, newHeaders[0].length).setValues(newHeaders);
+      }
+      
+      if (newItems.length > 0) {
+         const lastItemRow = itemSheet.getLastRow();
+         itemSheet.getRange(lastItemRow + 1, 1, newItems.length, newItems[0].length).setValues(newItems);
+      }
+      
+      let msg = `✅ Processed ${stats.count} new XMLs (${stats.items} items).`;
+      if (stats.updated > 0) msg += ` (Updated ${stats.updated} status changes).`;
+      if (stats.duplicates > 0) msg += ` (Skipped ${stats.duplicates} duplicates).`;
+      ui.alert(msg);
+      
+    } catch (e) {
+      console.error(e);
+      ui.alert('Error accessing Drive: ' + e.message);
+    }
+  },
+
+  /**
+   * Helper to scan folders recursively.
+   */
+  scanFolderRecursively: function(folder, rows, itemRows, uuidMap, stats, sheet) {
+    // A. Process Files in this folder
+    const files = folder.getFiles(); 
+    const isCancelledFolder = folder.getName().toUpperCase().includes("CANCELAD");
+
+    while (files.hasNext()) {
+      const file = files.next();
+      
+      if (!file.getName().toLowerCase().endsWith('.xml')) continue;
+
+      const xmlContent = file.getBlob().getDataAsString();
+      const record = this.parseCfdi(xmlContent, file.getName());
+      
+      if (record && record.header && record.header.uuid) {
+        
+        const h = record.header;
+        
+        // Determine Status from Folder
+        let statusFromFolder = isCancelledFolder ? 'Cancelled' : 'Active';
+
+        if (uuidMap.has(h.uuid)) {
+          // === UPSERT LOGIC ===
+          const rowIndex = uuidMap.get(h.uuid);
+          // Check Status (Column R is index 18 now, was 13)
+          // Optimization: Hardcoding column index is risky if schema changes, but fast.
+          // Let's be safe and read the 18th column or the LAST column.
+          const currentStatus = sheet.getRange(rowIndex, 18).getValue();
+
+          if (statusFromFolder === 'Cancelled' && currentStatus !== 'Cancelled') {
+             sheet.getRange(rowIndex, 18).setValue('Cancelled');
+             stats.updated++;
+          } else {
+             stats.duplicates++;
+          }
+          continue; 
+        }
+        
+        // === INSERT NEW ===
+        rows.push([
+          h.uuid, h.filename, h.date, h.type, 
+          h.issuerRfc, h.issuerName, h.receiverRfc, h.receiverName, 
+          h.subtotal, h.ivaTras, h.ivaRet, h.isrRet,
+          h.total, h.currency, h.exchangeRate, h.relatedUuid || '', h.paymentDate || '', 
+          statusFromFolder
+        ]);
+        
+        // Add Items
+        if (record.items && record.items.length > 0) {
+            record.items.forEach(item => {
+                itemRows.push([
+                    h.uuid, item.line, item.clave, item.desc, item.unit, 
+                    item.qty, item.price, item.amount, item.discount
+                ]);
+            });
+            stats.items += record.items.length;
+        }
+        
+        uuidMap.set(h.uuid, -1); 
+        stats.count++;
+      }
+    }
+
+    // B. Process Subfolders
+    const subfolders = folder.getFolders();
+    while (subfolders.hasNext()) {
+      this.scanFolderRecursively(subfolders.next(), rows, itemRows, uuidMap, stats, sheet);
+    }
+  },
+
+  /**
+   * Parses a single CFDI XML string.
+   */
+  parseCfdi: function(xmlText, filename) {
+    try {
+      const doc = XmlService.parse(xmlText);
+      const root = doc.getRootElement();
+      const ns = root.getNamespace(); 
+      const getAttr = (elem, name) => elem ? (elem.getAttribute(name) ? elem.getAttribute(name).getValue() : '') : '';
+      
+      // 1. HEADER INFO
+      const date = getAttr(root, 'Fecha');
+      const type = getAttr(root, 'TipoDeComprobante'); 
+      let total = getAttr(root, 'Total');
+      let subtotal = getAttr(root, 'SubTotal');
+      const currency = getAttr(root, 'Moneda');
+      const exchangeRate = getAttr(root, 'TipoCambio') || '1';
+      
+      const emisor = root.getChild('Emisor', ns);
+      const receptor = root.getChild('Receptor', ns);
+      const issuerRfc = getAttr(emisor, 'Rfc');
+      const issuerName = getAttr(emisor, 'Nombre');
+      const receiverRfc = getAttr(receptor, 'Rfc');
+      const receiverName = getAttr(receptor, 'Nombre');
+
+      // 2. TAXES (Global)
+      // Try to get Global Totals. If missing, we might need to sum them up (simplified here)
+      const impuestos = root.getChild('Impuestos', ns);
+      let ivaTras = 0;
+      let ivaRet = 0;
+      let isrRet = 0;
+
+      if (impuestos) {
+         const traslados = impuestos.getChild('Traslados', ns);
+         const retenciones = impuestos.getChild('Retenciones', ns);
+         
+         if (traslados) {
+             traslados.getChildren('Traslado', ns).forEach(t => {
+                 // Usually 002 is IVA
+                 if (getAttr(t, 'Impuesto') === '002') ivaTras += parseFloat(getAttr(t, 'Importe') || 0);
+             });
+         }
+         if (retenciones) {
+             retenciones.getChildren('Retencion', ns).forEach(r => {
+                 const imp = getAttr(r, 'Impuesto');
+                 if (imp === '002') ivaRet += parseFloat(getAttr(r, 'Importe') || 0); // IVA Ret
+                 if (imp === '001') isrRet += parseFloat(getAttr(r, 'Importe') || 0); // ISR Ret
+             });
+         }
+         // Also check attributes on Impuestos tag itself (CFDI 3.3 style sometimes)
+         if (getAttr(impuestos, 'TotalImpuestosTrasladados')) ivaTras = parseFloat(getAttr(impuestos, 'TotalImpuestosTrasladados'));
+         if (getAttr(impuestos, 'TotalImpuestosRetenidos')) {
+             // This is a lump sum of Retentions. Hard to split without children. 
+             // But CFDI 4.0 usually has children. We trust the loop above more if present.
+         }
+      }
+
+      // 3. UUID
+      let uuid = '';
+      const complemento = root.getChild('Complemento', ns);
+      if (complemento) {
+        const children = complemento.getChildren();
+        for (let i = 0; i < children.length; i++) {
+            if (children[i].getName() === 'TimbreFiscalDigital') {
+                uuid = getAttr(children[i], 'UUID');
+            }
+        }
+      }
+
+      // 4. PAYMENT LOGIC (unchanged)
+      let relatedUuid = '';
+      let paymentDate = '';
+      if (type === 'P' && complemento) {
+          const children = complemento.getChildren();
+          for (let i = 0; i < children.length; i++) {
+              if (children[i].getName() === 'Pagos') {
+                  const pago = children[i].getChildren('Pago', children[i].getNamespace())[0];
+                  if (pago) {
+                      paymentDate = getAttr(pago, 'FechaPago');
+                      const monto = getAttr(pago, 'Monto');
+                      if (parseFloat(total) === 0 && monto) total = monto;
+                      const docRel = pago.getChild('DoctoRelacionado', children[i].getNamespace());
+                      if (docRel) relatedUuid = getAttr(docRel, 'IdDocumento');
+                  }
+              }
+          }
+      }
+
+      // 5. ITEMS (Conceptos)
+      const items = [];
+      const conceptos = root.getChild('Conceptos', ns);
+      if (conceptos) {
+          let lineNum = 1;
+          conceptos.getChildren('Concepto', ns).forEach(c => {
+              items.push({
+                  line: lineNum++,
+                  clave: getAttr(c, 'ClaveProdServ'),
+                  desc: getAttr(c, 'Descripcion'),
+                  unit: getAttr(c, 'ClaveUnidad'),
+                  qty: getAttr(c, 'Cantidad'),
+                  price: getAttr(c, 'ValorUnitario'),
+                  amount: getAttr(c, 'Importe'),
+                  discount: getAttr(c, 'Descuento') || '0'
+              });
+          });
+      }
+
+      return {
+        header: {
+            filename, uuid, date, type, issuerRfc, issuerName, 
+            receiverRfc, receiverName, total, subtotal, currency, exchangeRate,
+            ivaTras, ivaRet, isrRet,
+            relatedUuid, paymentDate
+        },
+        items: items
+      };
+
+    } catch (e) {
+      console.error('Error parsing ' + filename + ': ' + e.message);
+      return null;
+    }
+  }
+};
+
+// ==========================================
+// 5. RULES ENGINE (Auto-Categorization)
+// ==========================================
+
+const RulesEngine = {
+  
+  // ⚙️ ACCOUNT CONFIGURATION (Update if you add new accounts)
+  ACCOUNT_MAP: {
+    "BANORTE 3073": { type: "DEBIT", currency: "MXN" },  // Fiscal
+    "BANORTE 0068": { type: "DEBIT", currency: "MXN" },  // Ops
+    "BANORTE 7717": { type: "DEBIT", currency: "MXN" },  // Personal
+    "BANORTE 2351": { type: "DEBIT", currency: "USD" },  // USD
+    "BANORTE 9534": { type: "CREDIT", currency: "MXN" }, // CC
+    "MERCADO PAGO": { type: "DEBIT", currency: "MXN" },
+    "NU":           { type: "DEBIT", currency: "MXN" }
+  },
+
+  /**
+   * Auto-categorizes the BANK_REGISTER sheet based on RULES and Logic.
+   */
+  autoCategorize: function() {
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const sheet = ss.getSheetByName('BANK_REGISTER');
+    const rulesSheet = ss.getSheetByName('RULES');
+    const ui = SpreadsheetApp.getUi();
+    
+    if (!sheet || !rulesSheet) {
+      ui.alert('⚠️ Missing BANK_REGISTER or RULES sheet.');
+      return;
+    }
+
+    // 1. Get Rules & Data
+    const rulesData = Utils.getSheetDataAsObj(rulesSheet);
+    const lastRow = sheet.getLastRow();
+    if (lastRow < 2) {
+      ui.alert('Bank Register is empty.');
+      return;
+    }
+    
+    const range = sheet.getRange(2, 1, lastRow - 1, sheet.getLastColumn());
+    const values = range.getValues();
+    const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0];
+    
+    // 2. Map Columns
+    const idx = {
+      desc: headers.indexOf('DESCRIPTION'),
+      cargo: headers.indexOf('Cargo'),   // Money Out
+      abono: headers.indexOf('Abono'),   // Money In
+      account: headers.indexOf('Account'),
+      supplier: headers.indexOf('SUPPLIER'),
+      category: headers.indexOf('CATEGORY'),
+      type: headers.indexOf('TYPE')
+    };
+
+    if (idx.desc === -1) {
+      ui.alert('❌ Error: Could not find DESCRIPTION column.');
+      return;
+    }
+
+    let updates = 0;
+    
+    // 3. Iterate Rows
+    const newValues = values.map(row => {
+      // Skip if fully categorized (Optimization)
+      if (row[idx.supplier] && row[idx.category] && row[idx.type]) return row;
+      
+      const desc = String(row[idx.desc] || '').toUpperCase();
+      const accountName = String(row[idx.account] || '').trim().toUpperCase();
+      const cargoVal = this.parseMoney(row[idx.cargo]);
+      const abonoVal = this.parseMoney(row[idx.abono]);
+      
+      // Determine Direction
+      const isInflow = abonoVal > 0;
+      const isOutflow = cargoVal < 0 || (cargoVal > 0 && abonoVal === 0); // Cargo can be positive string
+      
+      // Get Account Info (Default to Debit/MXN if unknown)
+      // Normalize key to match Map keys or simple lookup
+      let accountInfo = { type: "DEBIT", currency: "MXN" };
+      // Find matching key in map (fuzzy match or exact)
+      const mapKey = Object.keys(this.ACCOUNT_MAP).find(k => accountName.includes(k));
+      if (mapKey) accountInfo = this.ACCOUNT_MAP[mapKey];
+
+      let match = null;
+
+      // --- LOGIC LEVEL 1: STRUCTURAL RULES ---
+      
+      // A. Credit Card Payment Received (Inflow to Credit Card)
+      // Logic: Money entering a Credit Card is a payment to reduce debt (Transfer).
+      if (accountInfo.type === 'CREDIT' && isInflow) {
+        match = {
+          SUPPLIER_NAME: 'Credit Card Payment',
+          CATEGORY: 'Credit Card Payment',
+          TYPE: 'Transfer'
+        };
+      }
+      
+      // B. USD Income (Inflow to USD Account)
+      // Logic: Money entering a USD account is assumed to be Export Sales.
+      else if (accountInfo.currency === 'USD' && isInflow) {
+         match = {
+           SUPPLIER_NAME: 'Export Client', 
+           CATEGORY: 'Sales 0% IVA',
+           TYPE: 'Income'
+         };
+      }
+
+      // --- LOGIC LEVEL 2: KEYWORD RULES (Overrides Level 1 if specific match found) ---
+      if (desc) {
+        const rule = rulesData.find(r => {
+          const keyword = String(r.KEYWORD || '').toUpperCase();
+          return keyword && desc.includes(keyword);
+        });
+        
+        if (rule) {
+           match = rule; // Rule takes precedence
+        }
+      }
+      
+      // --- LOGIC LEVEL 3: DEFAULTS (If still no match) ---
+      if (!match && isInflow) {
+         // If it's a deposit/SPEI and we don't know what it is -> Flag it.
+         if (desc.includes('SPEI') || desc.includes('DEPOSITO') || desc.includes('ABONO')) {
+             match = {
+                 SUPPLIER_NAME: 'Uncategorized Inflow',
+                 CATEGORY: 'Uncategorized Inflow',
+                 TYPE: 'Income'
+             };
+         }
+      }
+
+      // Apply Match
+      if (match) {
+        let changed = false;
+        // Only fill if empty
+        if (!row[idx.supplier] && match.SUPPLIER_NAME) { row[idx.supplier] = match.SUPPLIER_NAME; changed = true; }
+        if (!row[idx.category] && match.CATEGORY) { row[idx.category] = match.CATEGORY; changed = true; }
+        if (!row[idx.type] && match.TYPE) { row[idx.type] = match.TYPE; changed = true; }
+        if (changed) updates++;
+      }
+
+      return row;
+    });
+
+    // 4. Write Back
+    if (updates > 0) {
+      range.setValues(newValues);
+      ui.alert(`✅ Enhanced Auto-Categorize: Updated ${updates} transactions.`);
+    } else {
+      ui.alert('No new categories applied.');
+    }
+  },
+
+  /**
+   * Helper to parse currency strings "$1,234.56" or "-$500" to floats.
+   */
+  parseMoney: function(val) {
+    if (typeof val === 'number') return val;
+    if (!val) return 0;
+    // Remove '$', ',', and spaces
+    const clean = String(val).replace(/[$, ]/g, '');
+    return parseFloat(clean) || 0;
   }
 };

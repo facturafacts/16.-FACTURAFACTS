@@ -1,0 +1,128 @@
+[
+  {
+    "FREQUENCY": "Monthly",
+    "STATUS": "Active",
+    "CURRENCY": "MXN",
+    "SERVICE": "Resico MX",
+    "EXPENSE_CATEGORIES": "Cost of Sales",
+    "INCOME_CATEGORIES": "Sales w/ IVA",
+    "TRANSACTION_TYPE": "Expense"
+  },
+  {
+    "FREQUENCY": "Annually",
+    "STATUS": "Inactive",
+    "CURRENCY": "USD",
+    "SERVICE": "Resico EE.UU.",
+    "EXPENSE_CATEGORIES": "Software",
+    "INCOME_CATEGORIES": "Sales 0% IVA",
+    "TRANSACTION_TYPE": "Income"
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Office Supplies",
+    "INCOME_CATEGORIES": "Sales (Resico)",
+    "TRANSACTION_TYPE": "Transfer"
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Travel",
+    "INCOME_CATEGORIES": "Loans / Credit",
+    "TRANSACTION_TYPE": ""
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Fuel",
+    "INCOME_CATEGORIES": "Tax Refund",
+    "TRANSACTION_TYPE": ""
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Food & Dining",
+    "INCOME_CATEGORIES": "Internal Transfer",
+    "TRANSACTION_TYPE": ""
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Utilities",
+    "INCOME_CATEGORIES": "Uncategorized Inflow",
+    "TRANSACTION_TYPE": ""
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Bank Fees",
+    "INCOME_CATEGORIES": "",
+    "TRANSACTION_TYPE": ""
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Taxes Paid",
+    "INCOME_CATEGORIES": "",
+    "TRANSACTION_TYPE": ""
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Credit Card Payment",
+    "INCOME_CATEGORIES": "",
+    "TRANSACTION_TYPE": ""
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Personal / Lifestyle",
+    "INCOME_CATEGORIES": "",
+    "TRANSACTION_TYPE": ""
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Rent & Lease",
+    "INCOME_CATEGORIES": "",
+    "TRANSACTION_TYPE": ""
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Insurance",
+    "INCOME_CATEGORIES": "",
+    "TRANSACTION_TYPE": ""
+  },
+  {
+    "FREQUENCY": "",
+    "STATUS": "",
+    "CURRENCY": "",
+    "SERVICE": "",
+    "EXPENSE_CATEGORIES": "Transfer",
+    "INCOME_CATEGORIES": "",
+    "TRANSACTION_TYPE": ""
+  }
+]

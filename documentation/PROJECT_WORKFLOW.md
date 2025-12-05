@@ -1,189 +1,81 @@
 # 📋 Project Workflow & Version Management
 
-This file documents development workflows for FACTURAFACTS, including version iteration. For system specs, see ARCHITECTURE_AND_STATUS .md.
+This file documents development workflows for FACTURAFACTS. For system specs, see ARCHITECTURE_AND_STATUS .md.
 
 ## Visual Folder Structure
-
-Use this tree for quick reference. Drop inputs (e.g., Excel files) in /ingest; processed results go to /output as CSV files.
 
 ```
 FACTURAFACTS/
 ├── .cursor/
 │   └── rules/
 │       ├── AGENTCONSTITUTION.MDC
-│       └── PROJECT_WORKFLOW_RULE.md  # (New: Lightweight rule)
-├── .clasp.json       # Clasp configuration (New)
-├── data_mirror/  # Mirrored CSV data
-│   ├── ACCT_RECONCILIATION.csv
-│   └── ... (other CSVs)
+│       └── PROJECT_WORKFLOW_RULE.md
+├── .clasp.json       # Clasp configuration
+├── data_mirror/      # Local JSON Database (Synced)
+│   ├── CLIENTS.json
+│   ├── SUBSCRIPTIONS.json
+│   └── ...
 ├── documentation/
 │   ├── ARCHITECTURE_AND_STATUS .md
-│   ├── PROJECT_WORKFLOW.md  # This file
-│   └── CLASP_GUIDE.md       # (New: Deployment guide)
-├── ingest/  # Drop inputs here (e.g., BD_v3.xlsx for migration)
-│   ├── 02. BD_V2.xlsx
-│   ├── shredder.js  # Ingestion scripts
-│   ├── remote_loader.js # Pull from Google Sheets
-│   └── push_mirror.js   # Push to Google Sheets
-├── local_sim/  # Simulation logic
-│   ├── logic.js
-│   ├── MockData.js
-│   └── simulator.js
-├── output/  # Generated CSV outputs (e.g., CLIENTS.csv)
-│   └── CLIENTS.csv  # Example from migration test
-├── node_modules/  # Dependencies
-├── package.json
-├── package-lock.json
-└── src/  # Main Google Apps Script Source
-    ├── appsscript.json # Manifest
-    └── Código.js       # Main Logic (Synced with Google)
+│   ├── PROJECT_WORKFLOW.md
+│   └── CLASP_GUIDE.md
+├── workbench/        # The Python Control Plane
+│   ├── analysis.ipynb     # Main Control Center (Jupyter)
+│   ├── manager.py         # Data Loading/Saving Logic
+│   ├── scanner.py         # Code Dependency Scanner
+│   ├── sync.py            # Pull from Google Sheets
+│   ├── push.py            # Push to Google Sheets
+│   └── ...
+├── src/              # Main Google Apps Script Source
+│   ├── appsscript.json
+│   └── Código.js
+├── package.json      # NPM Scripts (Shortcuts)
+└── requirements.txt  # Python Dependencies
 ```
 
-## 2. Deployment Workflow (Clasp)
+## 1. The "Live Sync" Workflow (Data)
 
-We use **Clasp (Command Line Apps Script Projects)** to sync code between this repository and the Google Sheet.
+We no longer use Excel file drops. We sync directly with the Google Sheet.
 
-*   **Source of Truth:** The `src/` folder.
-*   **Deploy Command:** `clasp push`
-*   **Pull Command:** `clasp pull` (Use carefully, overrides local).
-
-### Quick Deploy Guide
-1.  Make changes to `src/Código.js`.
-2.  Save the file.
-3.  Run in terminal:
-    ```bash
-    clasp push
-    ```
-4.  The Google Sheet is now updated.
-
-For setup instructions, see `documentation/CLASP_GUIDE.md`.
-
-## 3. Remote Sync & Push (Data)
-
-We use **Node.js scripts** to sync data between the local JSON mirror and the live Google Sheet.
-
-### A. Sync (Pull from Sheet)
-This updates your local `data_mirror/` with the latest live data.
+### A. Sync Down (Pull)
+Gets the latest data from the Google Sheet into your local `data_mirror/`.
 ```bash
 npm run sync
+# OR
+python workbench/sync.py
 ```
 
-### B. Push (Overwrite Sheet)
-**⚠️ WARNING:** This overwrites the live Google Sheet with your local JSON data. Use only for initialization or bulk fixes.
+### B. Sync Up (Push)
+**⚠️ WARNING:** This overwrites the remote Google Sheet with your local JSON data.
 ```bash
 npm run push
+# OR
+python workbench/push.py
 ```
 
-## 4. Repository Function Catalog
+## 2. The "Simulation" Workflow (Development)
 
-This section documents the Node.js tools available in the repository for data ingestion, transformation, and simulation.
+We use a Jupyter Notebook to simulate changes and check for code implications before committing.
 
-### 📥 Ingestion Tools (`ingest/`)
+### A. The Workbench
+1.  Open `workbench/analysis.ipynb`.
+2.  Run the initialization cell to load `db['SUBSCRIPTIONS']`, etc.
+3.  **Visualizing:** Use Pandas to view data.
+4.  **Simulating:** Create copies of dataframes (`df.copy()`) and apply transformations.
+5.  **Checking:** Run `scan_for_dependencies('COLUMN_NAME')` to see if your changes break `src/Código.js`.
 
-*   **`shredder.js`**
-    *   **`shred()`**: The entry point. Scans the `ingest/` directory for a single `.xlsx` source file.
-    *   It reads the file and extracts specific tabs (`CLIENTS`, `SUBSCRIPTIONS`, `BANK_REGISTER`, etc.) defined in the configuration.
-    *   It converts these tabs into individual JSON files in `data_mirror/`.
-    *   *Use case:* Run this whenever you drop a new Excel file to update the system's "memory".
+### B. Committing Changes
+Once a simulation is verified:
+1.  Save the DataFrame in the notebook: `save('SUBSCRIPTIONS', df)`.
+2.  Run `npm run push` to update the live system.
 
-*   **`builder.js`**
-    *   **`build(filename)`**: The reverse of the shredder.
-    *   It reads all JSON files from `data_mirror/`.
-    *   It combines them into a single Excel file (`.xlsx`) saved in the `output/` directory.
-    *   *Use case:* Run this after performing programmatic updates (via `transform/`) to generate the new Master File.
+## 3. Deployment Workflow (Code)
 
-### 🔬 Simulation & Logic (`local_sim/`)
+We use **Clasp** to sync Apps Script code (`src/`).
 
-*   **`logic.js`**
-    *   **`generateTasks(subscriptions, clients, targetDate)`**:
-        *   The "Pure Logic" core. It accepts raw arrays of data (Subscriptions, Clients) and a Javascript Date object.
-        *   It applies business rules (Status = Active, Frequency checks) to determine which tasks to create.
-        *   Returns a list of Task objects.
-    *   **`calculateProjectedExpenses(fixedExpenses, targetDate)`**:
-        *   Calculates the monthly burn rate.
-        *   Filters expenses based on frequency (Monthly vs Annual) and the target month.
+*   **Deploy:** `clasp push`
+*   **Pull:** `clasp pull`
 
-*   **`simulator.js`**
-    *   **Script**: Loads data from `data_mirror/` (as CSV/JSON), sets a simulation date (e.g., next month), and runs the `logic.js` functions.
-    *   Prints a summary table to the console.
-    *   *Use case:* Testing business logic changes without touching the real Google Sheet or Apps Script.
-
-## Version Iteration Process
-
-Goal: Evolve the database/schema (e.g., from v3 to v4) by enforcing the "Target Schema" defined in `ARCHITECTURE_AND_STATUS.md`.
-
-### The "Auto-Align" Protocol
-
-Instead of manually mapping columns, we use a **Schema Enforcer** script that reads the documentation's intent and applies it to the Excel file.
-
-1.  **Update Specs (The Contract):**
-    - Update `ARCHITECTURE_AND_STATUS.md` with the new column definitions.
-    - *Note: This is the only manual step for defining logic.*
-
-2.  **Ingest & Align (The Mechanism):**
-    - Drop the new Excel file (e.g., `BD_v4.xlsx`) into `/ingest`.
-    - **CRITICAL:** Ensure it is the *only* `.xlsx` file in that folder.
-    - Run `node ingest/migrator.js`.
-        - **Action:** Scans the Excel file.
-        - **Action:** Compares headers against the "Target Schema" in the script.
-        - **Action:** Adds missing columns automatically and saves a `_migrated` copy.
-    - Verify the `_migrated` file and rename/replace as the source of truth.
-
-3.  **Shred (The Sync):**
-    - Run `node ingest/shredder.js`.
-    - **Action:** Finds the single `.xlsx` file automatically (no hardcoded names).
-    - **Action:** Updates `/data_mirror` CSVs.
-
-### Tools
-
-- **ingest/migrator.js**: The Schema Enforcer. Contains the `TARGET_SCHEMA` map (must be kept in sync with docs).
-- **ingest/shredder.js**: The Dynamic Loader. Automatically finds the source file and extracts data.
-
-### Example
-
-- Drop `BD_v3.xlsx` in `/ingest`.
-- Run `node ingest/migrator.js`.
-- Check output `BD_v3_migrated.xlsx`.
-- Rename to `BD_v3_master.xlsx` (delete old).
-- Run `node ingest/shredder.js` to populate `/data_mirror`.
-
-This ensures robustness and simplicity—no scattered scripts.
-
-
-## Version Iteration Process
-
-Goal: Evolve the database/schema (e.g., from v3 to v4) by enforcing the "Target Schema" defined in `ARCHITECTURE_AND_STATUS.md`.
-
-### The "AI Admin" Protocol
-
-We use a JSON-based Mirror to act as the AI's "Working Memory", allowing for complex transformations without touching the original Excel until the very end.
-
-1.  **Update Specs (The Contract):**
-    - Update `ARCHITECTURE_AND_STATUS.md` with the new column definitions.
-    - *Note: This is the only manual step for defining logic.*
-
-2.  **Ingest (The Brain Load):**
-    - Ensure the current Master File is in `/ingest` (e.g., `BD_v3.xlsx`).
-    - Run `node ingest/shredder.js`.
-    - **Action:** Converts Excel tabs into JSON files in `/data_mirror`. This is the System State.
-
-3.  **Transform (The "One-Off" Fix):**
-    - AI writes a temporary script (e.g., `transform/v4_update.js`) to manipulate the JSON directly.
-    - **Actions:** Add columns, clean data, merge fields, apply defaults (e.g., Exchange Rates).
-    - AI runs the script to update `/data_mirror`.
-
-4.  **Build (The Candidate):**
-    - Run `node ingest/builder.js [Filename]`.
-    - **Action:** Packs the updated JSONs back into a single Excel file in `/output` (e.g., `BD_v4.xlsx`).
-
-5.  **Promote (The Cycle Completion):**
-    - **CRITICAL STEP:** Verify the new file in `/output`.
-    - **Action:** Move `output/BD_v4.xlsx` to `ingest/BD_v4.xlsx`.
-    - **Action:** Delete the old version from `/ingest`.
-    - The cycle is complete. `BD_v4.xlsx` is now the Source of Truth.
-
-### Tools
-
-- **ingest/shredder.js**: The Loader. Excel -> JSON.
-- **ingest/builder.js**: The Builder. JSON -> Excel.
-- **transform/*.js**: Bespoke, disposable scripts generated by AI for specific version upgrades.
+## 4. Legacy / Deprecated
+*   `ingest/` directory (Node.js shredders/builders) is deprecated in favor of direct Python sync.
+*   Excel file drops are no longer the source of truth.

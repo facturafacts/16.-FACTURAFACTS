@@ -1,10 +1,10 @@
 # 🏗️ FACTURAFACTS 2.0: MASTER DOCUMENTATION
 
-**Last Updated:** November 26, 2025
+**Last Updated:** December 05, 2025
 
 **Status:** 🚧 IN PROGRESS
 
-**Version:** 2.1.0 (Consolidated)
+**Version:** 2.2.0 (Financial Engine)
 
 ---
 
@@ -21,7 +21,7 @@ The goal is for this document to be the lite version or an accounting practice E
 
 1. **Decoupling:** We separate "WHO" (Clients) from "WHAT" (Subscriptions).
 2. **The Engine:** will be a set of logical and workflow functions that when triggered manually allow the user to run his business.
-3. **Finance Source of Truth:** We rely on a `BANK_REGISTER` (Raw Transactions) to drive all financial reporting.
+3. **Finance Source of Truth:** We rely on XMLs (Invoices) as the source of truth for Tax Compliance and Expense Tracking, and `BANK_REGISTER` for Cash Flow.
 
 ### 🔄 Data Ingestion Protocol (The Shredder)
 
@@ -33,6 +33,18 @@ The goal is for this document to be the lite version or an accounting practice E
 
 -**Safety:** Unknown tabs are left untouched. This allows the User to keep scratchpads or extra data in their Excel file without breaking the system.
 
+### 🐍 Local Workbench (Python/Pandas)
+
+**The Control Plane:** For complex data analysis, visualization, and bulk editing during development, we use a local Python environment.
+
+- **Data Source:** Reads directly from the `data_mirror` JSON files (the local database).
+- **Tooling:** Pandas DataFrames for tabular visualization and bulk operations.
+- **Workflow:**
+  1. Load JSON -> DataFrame.
+  2. Visualize/Analyze/Edit in Python.
+  3. Save DataFrame -> JSON.
+  4. Push changes to Google Sheets via `python workbench/push.py`.
+
 ---
 
 ## 🏗️ 2. SYSTEM ARCHITECTURE & SPECS
@@ -43,25 +55,27 @@ The system lives in a single Google Sheet backed by Google Apps Script (Deployab
 
 | Tab Name | Type | Description & Intention |
 | :--- | :--- | :--- |
+| `INVOICES` | Data Dump | **NEW: XML Truth.** Processed CFDI data from Google Drive. Source of truth for Taxes. |
 | `CLIENTS` | DB Table | **Directory.** The "Who". Static list of legal entities. Used for lookups. |
-| `SUBSCRIPTIONS` | DB Table | **Rules Engine.** The "What/When". Defines recurring revenue and work. Driving force of the Ops Engine. |
-| `WORK_TRACKER` | Output | **Checklist.** The "Now". Generated manually by menu trigger. The team lives here. |
-| `BANK_REGISTER` | Data Dump | **Truth.** Raw transactions. Source for all historical financial reporting. |
+| `SUBSCRIPTIONS` | DB Table | **Rules Engine.** The "What/When". Defines recurring revenue and work. |
+| `BANK_REGISTER` | Data Dump | **Truth.** Raw transactions. Source for all financial reporting. |
 | `FIXED_EXPENSES`| DB Table | **Burn Rate.** Defines recurring costs to project future cash flow. |
 | `ACCT_RECON` | Report | **Audit.** Ensures Bank Register matches Reality. |
 | `CATALOG` | Support | **Options.** Ensures options for the whole sheet are aviable for edit here. |
 
 ### 🧠 Logic Map (The Flow)
 
-#### A. Operations Flow (Monthly)
-
-1. **Trigger:** User selects from menu: "Generate Monthly To-Dos" (automated from subscriptions) or "Create Ad-Hoc Todo" (manual one-off task). This ensures no direct edits to avoid overwrites.
-2. **Input:** Reads `SUBSCRIPTIONS` (for monthly) or user prompts (for ad-hoc).
-3. **Logic:**
-   - Is `STATUS` == 'Active'?
-   - Is `FREQ` == 'Monthly' OR (`FREQ` == 'Annual' AND `NEXT_DUE` == Current Month)?
-   - For ad-hoc: Append new row without overwriting; conditionally trigger steps based on user input.
-4. **Output:** Writes new rows to `WORK_TRACKER`. Auto-fills MONTH and YEAR via script on trigger.
+#### A. XML Ingestion Flow (The "Truth" Engine)
+1. **Trigger:** User drops a month's folder (e.g., `NOV_2025`) into the configured Google Drive Drop Box.
+2. **Action:** Menu > "Process XMLs from Drive".
+3. **Logic (Smart Upsert):**
+   - **Scan:** Recursively finds every `.xml` file in subfolders.
+   - **Status:** Checks if file is in a `CANCELADOS` subfolder.
+   - **Upsert:**
+     - If New UUID -> Adds row.
+     - If Existing UUID -> Updates Status if changed (Active -> Cancelled).
+     - If Duplicate -> Skips.
+4. **Output:** Populates `INVOICES` tab with clean, deduplicated data.
 
 #### B. Finance Flow (Projected)
 
@@ -114,20 +128,20 @@ The system lives in a single Google Sheet backed by Google Apps Script (Deployab
 | **UNDECIDED** | | Bool | Step 8. (Placeholder for future expansion.) |
 | **UNDECIDED** | | Bool | Step 9. (Placeholder for future expansion.) |
 
-#### Tab 3: WORK_TRACKER (Ops)
+#### Tab 3: INVOICES (New)
 
-*The output of the engine. IMPORTANT: Do not edit directly—use menu options ("Generate Monthly To-Dos" or "Create Ad-Hoc Todo") to insert rows and avoid overwrites. Suggest protecting the sheet (via Sheets tools) and freezing headers to limit edits to checkboxes/notes only. For ad-hoc tasks (e.g., client-requested work): Appends new rows; reuses step columns as N/A if not applicable, with conditional triggering based on specified conditions. Impact: Minimal to spreadsheet; enhances flexibility without breaking automation.*
+*Source of truth for tax compliance and expense tracking.*
 
-| Column | Logic Source |
+| Column | Description |
 | :--- | :--- |
-| **ID** | Generated: `D-{PERIOD}-{SUB_ID}`. Prevents duplicates. |
-| **TYPE** | "Monthly" (Auto) or "Ad-Hoc" (Manual). |
-| **CLIENT** | Lookup from `CLIENTS`. |
-| **MONTH** | Auto-fills given the month it was triggered in (via script, e.g., new Date().getMonth() + 1). Protected/read-only. |
-| **YEAR** | Auto-fills given the year it was triggered in (via script, e.g., new Date().getFullYear()). Protected/read-only. |
-| **DEADLINE** | Date with calendar picker option (enabled via Google Sheets Data Validation). Auto-set to 17th of current month. |
-| **DELEGATE** | Pulled from `SUBSCRIPTIONS.LEAD_STAFF`. |
-| **[STEPS]** | If Sub has `[x]`, creates empty `[ ]`. If Sub has `[ ]`, creates `N/A`. |
+| **UUID** | Unique Fiscal ID (Key). |
+| **FILENAME** | Source file name. |
+| **DATE** | Issue Date. |
+| **TYPE** | `I` (Ingreso), `E` (Egreso), `P` (Pago). |
+| **ISSUER_RFC** | Tax ID of the vendor. |
+| **TOTAL** | Final amount. |
+| **STATUS** | `Active` (Default) or `Cancelled` (Folder-based). |
+| **RELATED_UUID** | Links Payments (`P`) to Invoices (`I`). |
 
 #### Tab 4: FIXED_EXPENSES_SETUP
 
@@ -141,9 +155,18 @@ The system lives in a single Google Sheet backed by Google Apps Script (Deployab
 | **FREQUENCY** | Enum | Dropdown: MONTHLY / ANNUAL. (New: Defines recurrence.) |
 | **NEXT_DUE** | Date | **CRITICAL LOGIC**: For MONTHLY, defaults to end of next month (e.g., via formula =EOMONTH(TODAY(),1)). For ANNUAL, mandatory. Suggestion: Use conditional formatting to color red if row is filled (e.g., DESC/AMOUNT present) but NEXT_DUE is empty—ensures data integrity without full rigidity. |
 
-#### Tab 5: CATALOG - ADDED
+#### Tab 5: CATALOG (Columnar)
 
-PLEASE ENSURE THAT GIVEN OUR COLUMNS IN THE WHOLE SHEET, WE HAVE OPTIONS FOR ALL THE ONES THAT NEED (DIFFERENT COLUMS CAN SHARE THE SAME OPTIONS LIKE YES / NO TYPES ACTIVE / INACTIVE)
+*The Source of Truth for Dropdowns.*
+
+- **Layout:** Column Headers are Categories (e.g., `FREQUENCY`, `STATUS`). Rows below are the options.
+- **Usage:** The script reads this tab dynamically to generate dropdowns in other sheets.
+- **Management:** Add a new column to add a new category. Add a row to add a new option.
+
+| FREQUENCY | STATUS | CURRENCY | SERVICE |
+| :--- | :--- | :--- | :--- |
+| Monthly | Active | MXN | Resico MX |
+| Annually | Inactive | USD | ... |
 
 ---
 
@@ -155,18 +178,20 @@ PLEASE ENSURE THAT GIVEN OUR COLUMNS IN THE WHOLE SHEET, WE HAVE OPTIONS FOR ALL
 
 - **`onOpen()`**: Creates the 'FacturaFacts' menu. (Verified)
 
-### 🟡 Operations Engine (The Controller)
+### 🟡 [REMOVED] Operations Engine
 
-- **`OpsEngine.runMonthlyGeneration()`**: Orchestrator. Checks sheet structure -> Fetch Data -> Filter Active/Due -> Write to Tracker.
-- **`OpsEngine.runAdHocCreation()`**: Handles manual one-off task creation via UI prompts.
-- **`OpsEngine.ensureStructure(sheet)`**: Verifies `WORK_TRACKER` exists and has correct headers. Creates them if missing.
-- **`OpsEngine.protectTracker(sheet)`**: Freezes top row, protects the sheet structure, but whitelists "Step" columns for user editing.
-- **`Utils.getSheetDataAsObj(sheet)`**: Robustness helper that reads columns by name, not index.
+*(The Task Generation Logic has been removed to focus on Financial Reporting)*
 
 ### 🔵 Format Engine (UI & UX)
 
-- **`FormatEngine.applyHeaderStyle(sheet)`**: Applies standard style (Blue-Grey #546E7A, White, Bold, Montserrat) to the first row.
+- **`FormatEngine.applyHeaderStyle(sheet)`**: Applies standard style (Navy #0D202F, White, Bold, Montserrat) to the first row.
 - **`FormatEngine.applyGlobalStyles()`**: Iterates through ALL sheets and applies the header style. Triggered via Menu.
+
+### 🟣 XML Engine (New)
+
+- **`processPendingXmls()`**: Main orchestrator.
+- **`scanFolderRecursively()`**: Deep scan of Drive folders. Implements "Folder Name = Status" logic.
+- **`parseCfdi()`**: Extracts critical data points from raw XML content.
 
 ### 🔴 Finance Hub Functions (Planned)
 

@@ -1,0 +1,52 @@
+[
+  {
+    "NAME": "BANORTE 3073",
+    "ACCOUNT_TYPE": "DEBIT",
+    "CURRENCY": "MXN",
+    "INITIAL_BALANCE": 0,
+    "START_DATE": "2024-01-01"
+  },
+  {
+    "NAME": "BANORTE 0068",
+    "ACCOUNT_TYPE": "DEBIT",
+    "CURRENCY": "MXN",
+    "INITIAL_BALANCE": 0,
+    "START_DATE": "2024-01-01"
+  },
+  {
+    "NAME": "BANORTE 7717",
+    "ACCOUNT_TYPE": "DEBIT",
+    "CURRENCY": "MXN",
+    "INITIAL_BALANCE": 0,
+    "START_DATE": "2024-01-01"
+  },
+  {
+    "NAME": "BANORTE 2351",
+    "ACCOUNT_TYPE": "DEBIT",
+    "CURRENCY": "USD",
+    "INITIAL_BALANCE": 0,
+    "START_DATE": "2024-01-01"
+  },
+  {
+    "NAME": "BANORTE 9534",
+    "ACCOUNT_TYPE": "CREDIT",
+    "CURRENCY": "MXN",
+    "INITIAL_BALANCE": "",
+    "START_DATE": ""
+  },
+  {
+    "NAME": "MERCADO PAGO",
+    "ACCOUNT_TYPE": "DEBIT",
+    "CURRENCY": "MXN",
+    "INITIAL_BALANCE": 0,
+    "START_DATE": "2024-01-01"
+  },
+  {
+    "NAME": "NU",
+    "ACCOUNT_TYPE": "DEBIT",
+    "CURRENCY": "MXN",
+    "INITIAL_BALANCE": 0,
+    "START_DATE": "2024-01-01"
+  }
+]
+

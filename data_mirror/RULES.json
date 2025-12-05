@@ -1,0 +1,248 @@
+[
+  {
+    "KEYWORD": "AMAZON",
+    "SUPPLIER_NAME": "Amazon",
+    "CATEGORY": "Office Supplies",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "AMZN",
+    "SUPPLIER_NAME": "Amazon",
+    "CATEGORY": "Office Supplies",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "CURSOR",
+    "SUPPLIER_NAME": "Cursor",
+    "CATEGORY": "Software",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "GOOGLE",
+    "SUPPLIER_NAME": "Google",
+    "CATEGORY": "Software",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "GSUITE",
+    "SUPPLIER_NAME": "Google",
+    "CATEGORY": "Software",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "DIGITALOCEA",
+    "SUPPLIER_NAME": "DigitalOcean",
+    "CATEGORY": "Software",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "GODADDY",
+    "SUPPLIER_NAME": "GoDaddy",
+    "CATEGORY": "Software",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "SPOTIFY",
+    "SUPPLIER_NAME": "Spotify",
+    "CATEGORY": "Software",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "OPENROUTER",
+    "SUPPLIER_NAME": "OpenRouter",
+    "CATEGORY": "Software",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "UBER",
+    "SUPPLIER_NAME": "Uber",
+    "CATEGORY": "Travel",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "GASOL",
+    "SUPPLIER_NAME": "Gasoline",
+    "CATEGORY": "Fuel",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "GAS ",
+    "SUPPLIER_NAME": "Gasoline",
+    "CATEGORY": "Fuel",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "REST ",
+    "SUPPLIER_NAME": "Restaurant",
+    "CATEGORY": "Food & Dining",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "TACO",
+    "SUPPLIER_NAME": "Restaurant",
+    "CATEGORY": "Food & Dining",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "PIZZA",
+    "SUPPLIER_NAME": "Restaurant",
+    "CATEGORY": "Food & Dining",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "FRUTERIA",
+    "SUPPLIER_NAME": "Fruteria Hnos Salgado",
+    "CATEGORY": "Food & Dining",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "OXXO",
+    "SUPPLIER_NAME": "OXXO",
+    "CATEGORY": "Food & Dining",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "FRESKO",
+    "SUPPLIER_NAME": "Fresko",
+    "CATEGORY": "Food & Dining",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "CFE",
+    "SUPPLIER_NAME": "CFE",
+    "CATEGORY": "Utilities",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "SUMINISTRO",
+    "SUPPLIER_NAME": "CFE",
+    "CATEGORY": "Utilities",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "BANORTE",
+    "SUPPLIER_NAME": "Banorte",
+    "CATEGORY": "Bank Fees",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "COMISION",
+    "SUPPLIER_NAME": "Banorte",
+    "CATEGORY": "Bank Fees",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "MANEJO DE CUENTA",
+    "SUPPLIER_NAME": "Banorte",
+    "CATEGORY": "Bank Fees",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "TRASPASO",
+    "SUPPLIER_NAME": "Internal Transfer",
+    "CATEGORY": "Transfer",
+    "TYPE": "Transfer"
+  },
+  {
+    "KEYWORD": "SPEI RECIBIDO",
+    "SUPPLIER_NAME": "Transfer",
+    "CATEGORY": "Transfer",
+    "TYPE": "Transfer"
+  },
+  {
+    "KEYWORD": "DEPOSITO DE CUENTA",
+    "SUPPLIER_NAME": "Internal Transfer",
+    "CATEGORY": "Transfer",
+    "TYPE": "Transfer"
+  },
+  {
+    "KEYWORD": "PAGO BANCA DIGITAL",
+    "SUPPLIER_NAME": "Credit Card Payment",
+    "CATEGORY": "Credit Card Payment",
+    "TYPE": "Transfer"
+  },
+  {
+    "KEYWORD": "FRANK PEREZ",
+    "SUPPLIER_NAME": "Frank Perez",
+    "CATEGORY": "Cost of Sales",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "TERESA HUERT",
+    "SUPPLIER_NAME": "Teresa Huerta",
+    "CATEGORY": "Cost of Sales",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "INSUMOS Y MATERIALES",
+    "SUPPLIER_NAME": "Insumos Chip",
+    "CATEGORY": "Sales w/ IVA",
+    "TYPE": "Income"
+  },
+  {
+    "KEYWORD": "THE ZEN SAMURAI",
+    "SUPPLIER_NAME": "The Zen Samurai",
+    "CATEGORY": "Sales w/ IVA",
+    "TYPE": "Income"
+  },
+  {
+    "KEYWORD": "WISE PAYMENTS",
+    "SUPPLIER_NAME": "Wise",
+    "CATEGORY": "Sales 0% IVA",
+    "TYPE": "Income"
+  },
+  {
+    "KEYWORD": "RICARDO GARCI",
+    "SUPPLIER_NAME": "Ricardo Garcia",
+    "CATEGORY": "Personal / Lifestyle",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "LEI",
+    "SUPPLIER_NAME": "Leif",
+    "CATEGORY": "Personal / Lifestyle",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "GRACIE ALQUILE",
+    "SUPPLIER_NAME": "Gracie",
+    "CATEGORY": "Rent & Lease",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "AGRICOLE",
+    "SUPPLIER_NAME": "Agricole Cooperativa",
+    "CATEGORY": "Food & Dining",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "PAYRO",
+    "SUPPLIER_NAME": "Payro",
+    "CATEGORY": "Personal / Lifestyle",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "PAGO REFERENCIADO",
+    "SUPPLIER_NAME": "SAT",
+    "CATEGORY": "Taxes Paid",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "IMSS",
+    "SUPPLIER_NAME": "IMSS",
+    "CATEGORY": "Taxes Paid",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "IMPUESTO DEPOSITO",
+    "SUPPLIER_NAME": "SAT",
+    "CATEGORY": "Taxes Paid",
+    "TYPE": "Expense"
+  },
+  {
+    "KEYWORD": "GPO NAL PROV",
+    "SUPPLIER_NAME": "GNP Seguros",
+    "CATEGORY": "Insurance",
+    "TYPE": "Expense"
+  }
+]

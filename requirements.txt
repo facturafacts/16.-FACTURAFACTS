@@ -1,0 +1,7 @@
+pandas
+tabulate
+gspread
+jupyter
+ipykernel
+openpyxl
+numpy
